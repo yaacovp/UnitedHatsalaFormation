@@ -70,7 +70,6 @@
       "answer": "<div style='text-align: left;'><strong>🚨 SYMPATHIQUE (alerte)</strong><br>→ Pupilles dilatées<br>→ Cœur rapide<br>→ Bronches dilatées<br>→ Digestion arrêtée<br><br><strong>😌 PARASYMPATHIQUE (repos)</strong><br>→ Pupilles contractées<br>→ Cœur ralenti<br>→ Bronches contractées<br>→ Digestion active</div>",
       "difficulty": 0
     },
-
     {
       "id": "card_011",
       "section": "nerveux-nerfs",
@@ -209,6 +208,1427 @@
       "section": "cardio-sang",
       "question": "Durée de vie et rôle des plaquettes ?",
       "answer": "<div style='text-align: left;'><strong>⏱️ DURÉE DE VIE</strong><br>→ 7 à 10 jours<br><br><strong>🩹 RÔLE</strong><br>→ Essentielles pour la coagulation<br>→ Sans plaquettes : les brèches ne se colmatent pas</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_031",
+      "section": "reanimation-intro",
+      "question": "Après combien de temps sans oxygène les lésions cérébrales deviennent-elles irréversibles ?",
+      "answer": "Après <strong>4 à 6 minutes</strong> d'anoxie. Une ambulance met en moyenne environ 9 min : d'où la RCP immédiate.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_032",
+      "section": "reanimation-intro",
+      "question": "Que signifie AVPU et à quel niveau la victime est-elle inconsciente ?",
+      "answer": "<div style='text-align: left;'>A : Alert<br>V : Verbal (réagit à la voix)<br>P : Pain (réagit à la douleur)<br>U : Unresponsive<br><br>Inconsciente uniquement au niveau <strong>U</strong>.</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_033",
+      "section": "reanimation-intro",
+      "question": "Quand passe-t-on du protocole ABC au C-A-B ?",
+      "answer": "En cas d'<strong>arrêt cardiaque</strong> : absence de respiration ET de pouls. On commence immédiatement les compressions.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_034",
+      "section": "reanimation-intro",
+      "question": "Comment considérer une respiration agonique (gasp) ?",
+      "answer": "Comme une <strong>absence de respiration</strong> : halètements bruyants et inefficaces, ce sont les dernières respirations.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_035",
+      "section": "reanimation-intro",
+      "question": "Pouls présent mais pas de respiration : que faire ?",
+      "answer": "Uniquement des <strong>insufflations</strong>, et revérifier le pouls très souvent (toutes les minutes, 2 min maximum), car le cœur peut s'arrêter rapidement.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_036",
+      "section": "reanimation-intro",
+      "question": "Quels sont les paramètres des compressions thoraciques chez l'adulte ?",
+      "answer": "<div style='text-align: left;'>📍 Moitié inférieure du sternum, surface rigide<br>🎵 100 à 120 /min<br>📏 5 à 6 cm<br>↕️ Relâchement complet<br>🔁 30:2<br>🔄 Relais toutes les 2 min, en moins de 5 s</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_037",
+      "section": "reanimation-intro",
+      "question": "Quel moyen de ventilation pour un secouriste seul ? Et le BAVU ?",
+      "answer": "Seul : <strong>masque de poche</strong>. Le BAVU nécessite au moins deux secouristes (seul, il interromprait les compressions).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_038",
+      "section": "reanimation-intro",
+      "question": "Quel pouls prendre chez un inconscient, et combien de temps maximum ?",
+      "answer": "Le <strong>pouls carotidien</strong> (perceptible même avec une tension basse), en <strong>10 secondes maximum</strong>, en même temps que la respiration.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_039",
+      "section": "reanimation-intro",
+      "question": "Le défibrillateur choque-t-il en cas d'asystolie ?",
+      "answer": "Non. Il ne choque qu'en cas de <strong>fibrillation</strong> (activité électrique chaotique), pas en cas d'asystolie (arrêt total).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_040",
+      "section": "maladies-convulsion-syncope",
+      "question": "Qu'est-ce qu'un état de mal épileptique ?",
+      "answer": "Une crise de <strong>plus de 5 minutes</strong> ou des crises successives <strong>sans récupération</strong>. Urgence vitale : 15/112 immédiat.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_041",
+      "section": "maladies-convulsion-syncope",
+      "question": "Quelles sont les phases d'une crise grand mal ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Aura (parfois)<br>2️⃣ Perte de connaissance, chute<br>3️⃣ Phase tonique (raideur)<br>4️⃣ Phase clonique (secousses)<br>5️⃣ Phase post-ictale (confusion, somnolence)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_042",
+      "section": "maladies-convulsion-syncope",
+      "question": "Pendant une convulsion, quels sont les interdits ?",
+      "answer": "<div style='text-align: left;'>❌ Ne rien mettre dans la bouche<br>❌ Ne pas retenir les mouvements<br>❌ Rien à boire ni à manger<br>« Ne bloque pas, protège »</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_043",
+      "section": "maladies-convulsion-syncope",
+      "question": "Que mesurer en priorité après une convulsion ?",
+      "answer": "La <strong>glycémie</strong> : une hypoglycémie peut provoquer des convulsions.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_044",
+      "section": "maladies-convulsion-syncope",
+      "question": "Convulsion fébrile : âge typique et conduite pour la fièvre ?",
+      "answer": "Environ <strong>6 mois à 6 ans</strong>, montée rapide de fièvre. Retirer des vêtements, <strong>serviette tiède</strong> (jamais froide ni glace). Risque de récidive dans les 24 h.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_045",
+      "section": "maladies-convulsion-syncope",
+      "question": "Comment différencier syncope et convulsion ?",
+      "answer": "<div style='text-align: left;'>Syncope : prodromes, corps mou, récupération rapide (moins d'1 min)<br>Convulsion : raideur + secousses, morsure latérale de langue, urines, post-ictal lent et confus</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_046",
+      "section": "maladies-convulsion-syncope",
+      "question": "Quelles erreurs éviter face à une syncope ?",
+      "answer": "Ne pas jeter d'eau sur le visage, ne pas donner de claques, ne pas relever assis/debout trop tôt.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_047",
+      "section": "maladies-convulsion-syncope",
+      "question": "Hyperglycémie ou hypoglycémie : quels signes les distinguent ?",
+      "answer": "<div style='text-align: left;'>Hyper : lente (jours), peau rouge et sèche, haleine acétonique<br>Hypo : rapide (minutes), peau pâle et moite, sueurs, agressivité</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_048",
+      "section": "maladies-convulsion-syncope",
+      "question": "Hypoglycémie : conduite selon l'état de conscience ?",
+      "answer": "Conscient et avale : <strong>sucre rapide</strong> puis sucre lent. Inconscient ou ne peut avaler : <strong>rien par la bouche</strong>, PLS, SAMU, débrancher la pompe à insuline. Jamais d'insuline.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_049",
+      "section": "maladies-convulsion-syncope",
+      "question": "Quels sont les repères de glycémie à connaître ?",
+      "answer": "Hypoglycémie : moins de <strong>70 mg/dL</strong>. À jeun : environ 70-100 mg/dL. Après repas : jusqu'à 140. Seuil rénal : <strong>180 mg/dL</strong> (glycosurie au-delà).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_050",
+      "section": "maladies-neuro",
+      "question": "Que signifie FAST ?",
+      "answer": "<div style='text-align: left;'>F : Face (sourire asymétrique)<br>A : Arms (un bras retombe)<br>S : Speech (trouble de la parole)<br>T : Time (15/112 + noter l'heure de début)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_051",
+      "section": "maladies-neuro",
+      "question": "Combien de signes FAST faut-il pour alerter ?",
+      "answer": "<strong>Un seul</strong> signe suffit pour déclencher l'alerte maximale.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_052",
+      "section": "maladies-neuro",
+      "question": "Quelles sont les proportions des deux types d'AVC ?",
+      "answer": "Ischémique (artère bouchée) : environ <strong>80-85%</strong>. Hémorragique (artère rompue) : environ <strong>15-20%</strong>, souvent plus grave.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_053",
+      "section": "maladies-neuro",
+      "question": "Qu'est-ce qu'un AIT et que faire ?",
+      "answer": "Un « mini-AVC » dont les symptômes disparaissent en moins de 24 h. Signal d'alarme d'un AVC imminent : <strong>hôpital obligatoire</strong>, même si tout est redevenu normal.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_054",
+      "section": "maladies-neuro",
+      "question": "Une SpO2 à 98% permet-elle d'écarter un AVC ?",
+      "answer": "<strong>Non</strong>. Le sang est bien oxygéné, mais il n'arrive plus à la zone bloquée du cerveau.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_055",
+      "section": "maladies-neuro",
+      "question": "Pourquoi noter l'heure de début des symptômes ?",
+      "answer": "Certains traitements (thrombolyse, qui dissout le caillot) ne peuvent être donnés que dans une fenêtre de quelques heures.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_056",
+      "section": "maladies-neuro",
+      "question": "Peut-on distinguer AVC et AIT sur le terrain ?",
+      "answer": "Non. Toute suspicion est traitée comme un AVC : on dit au régulateur « <strong>suspicion d'AVC</strong> ».",
+      "difficulty": 0
+    },
+    {
+      "id": "card_057",
+      "section": "maladies-neuro",
+      "question": "Masque haute concentration ou BAVU : quelles indications ?",
+      "answer": "MHC : personne <strong>consciente</strong> en détresse respiratoire. BAVU : <strong>inconsciente</strong> ou ventilation inefficace (6 /min ou moins, superficielle) ou qui s'épuise.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_058",
+      "section": "maladies-neuro",
+      "question": "Quel est le facteur de risque n°1 de l'AVC ?",
+      "answer": "L'<strong>hypertension artérielle</strong> (pour l'AVC ischémique et hémorragique).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_059",
+      "section": "maladies-diabete-intox",
+      "question": "Quels sont les seuils de l'hypoglycémie et de l'hyperglycémie ?",
+      "answer": "Hypoglycémie : <strong>&lt; 70 mg/dL</strong> (signes surtout sous 60).<br>Hyperglycémie : <strong>&gt; 140 mg/dL</strong>.<br>Normal à jeun : 70-100 mg/dL.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_060",
+      "section": "maladies-diabete-intox",
+      "question": "Quels sont les signes d'une hypoglycémie et quel est le piège classique ?",
+      "answer": "Pâleur, sueurs, tremblements, faim, palpitations, confusion.<br>Piège : un comportement <strong>agressif ou confus</strong>, pris à tort pour de la mauvaise volonté.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_061",
+      "section": "maladies-diabete-intox",
+      "question": "Conduite à tenir devant une hypoglycémie chez une personne consciente ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Sucre rapide (confiture, jus, miel, sucre)<br>2️⃣ PUIS sucre lent (pain) pour éviter la rechute<br>3️⃣ Pompe à insuline : la déconnecter</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_062",
+      "section": "maladies-diabete-intox",
+      "question": "Hypoglycémie chez une personne inconsciente : que faire ?",
+      "answer": "Ne RIEN faire avaler. <strong>Glucogel</strong> sur les gencives et sous la langue, PLS, alerter, surveiller, réappliquer si la conscience se dégrade à nouveau.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_063",
+      "section": "maladies-diabete-intox",
+      "question": "Quels signes évoquent une hyperglycémie et quelle conduite tenir ?",
+      "answer": "Peau rouge, soif intense, urines fréquentes, fatigue, haleine acétonique (piège : confusion avec l'ivresse).<br>Conduite : <strong>transport à l'hôpital</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_064",
+      "section": "maladies-diabete-intox",
+      "question": "Doute entre hypo et hyperglycémie, pas de glucomètre : que faire ?",
+      "answer": "Donner du sucre (Glucogel si inconscient). Mieux vaut du sucre « pour rien » qu'une hypoglycémie manquée.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_065",
+      "section": "maladies-diabete-intox",
+      "question": "Glycémie capillaire : quelle goutte utiliser et pourquoi ?",
+      "answer": "Après désinfection et environ 30 s de séchage, on essuie la <strong>1re goutte</strong> (contaminée par l'alcool) et on utilise la <strong>2e</strong>. « HI » / « LO » = erreur, refaire la mesure.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_066",
+      "section": "maladies-diabete-intox",
+      "question": "Quels sont les deux interdits face à une intoxication ?",
+      "answer": "<div style='text-align: left;'>🚫 Ne JAMAIS faire vomir (le caustique brûle une 2e fois)<br>🚫 Ne JAMAIS donner à boire ou à manger</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_067",
+      "section": "maladies-diabete-intox",
+      "question": "Quelles informations recueillir face à une intoxication ?",
+      "answer": "<div style='text-align: left;'>❓ Quoi (produit, emballage)<br>⚖️ Combien<br>🕐 Quand<br>🍺 Avec quoi (alcool, drogues)<br>🤔 Pourquoi (accidentel / volontaire)</div>Puis appeler le centre antipoison.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_068",
+      "section": "maladies-diabete-intox",
+      "question": "Intoxication au CO : mécanisme et piège ?",
+      "answer": "Le CO a une affinité 200 à 300 fois plus forte que l'O₂ pour l'hémoglobine et prend sa place.<br>Piège : <strong>peau rose vif</strong> = signe de grande gravité, pas de bonne santé.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_069",
+      "section": "maladies-respi",
+      "question": "Qu'est-ce que le piège de la « fausse amélioration » ?",
+      "answer": "Une respiration qui ralentit ou se calme après une phase de lutte signe souvent l'<strong>épuisement</strong> et une décompensation imminente, pas une amélioration.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_070",
+      "section": "maladies-respi",
+      "question": "Quels signes définissent un status asthmaticus ?",
+      "answer": "Crise qui persiste malgré les bronchodilatateurs, avec épuisement : ne parle plus, <strong>silence auscultatoire</strong>, bradypnée, somnolence ou agitation, cyanose. Urgence vitale.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_071",
+      "section": "maladies-respi",
+      "question": "BPCO : quelle cible de saturation sous oxygène ?",
+      "answer": "<strong>SpO₂ 88-92 %</strong> avec un O₂ titré (débit faible au départ) pour éviter la rétention de CO₂. On compare à la saturation habituelle du patient.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_072",
+      "section": "maladies-respi",
+      "question": "OAP : signe caractéristique, position et interdit ?",
+      "answer": "Mousse rosée.<br>Position <strong>assise stricte, jambes pendantes</strong> + O₂ haute concentration.<br>❌ Ne jamais allonger la victime.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_073",
+      "section": "maladies-respi",
+      "question": "Quels éléments font suspecter une embolie pulmonaire ?",
+      "answer": "« Soudain + douleur + souffle court ».<br>Facteurs de risque : immobilisation, vol long, chirurgie récente, fracture d'os long, contraception + tabac, TVP.<br>Ne pas faire marcher la victime.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_074",
+      "section": "maladies-respi",
+      "question": "Quelles sont les 3 situations où l'on injecte l'adrénaline dans l'anaphylaxie ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Peau/muqueuses + atteinte respiratoire OU circulatoire<br>2️⃣ Hypotension isolée après exposition chez un allergique connu<br>3️⃣ Au moins 2 des 4 systèmes touchés (peau, respi, circulatoire, digestif)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_075",
+      "section": "maladies-respi",
+      "question": "EpiPen® : doses, site et durée de maintien ?",
+      "answer": "Adulte <strong>0,3 mg</strong>, enfant <strong>0,15 mg</strong>. Face externe de la cuisse, maintenir <strong>10 secondes</strong>. 2e dose avec un nouveau stylo si pas d'amélioration après 5-10 min.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_076",
+      "section": "maladies-respi",
+      "question": "Hypotension seuil (TAS) chez l'adulte, l'enfant et le nourrisson dans l'anaphylaxie ?",
+      "answer": "Adulte : &lt; 90 mmHg<br>Enfant : &lt; 70 + (âge × 2)<br>Nourrisson : &lt; 70 mmHg",
+      "difficulty": 0
+    },
+    {
+      "id": "card_077",
+      "section": "maladies-respi",
+      "question": "Conduite à tenir devant une hyperventilation ?",
+      "answer": "Rassurer, isoler au calme, guider la respiration : <strong>inspirer 4 s par le nez, expirer 6 s par la bouche</strong>. Ne pas forcer à respirer dans un sac. Toujours écarter une cause médicale grave.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_078",
+      "section": "maladies-respi",
+      "question": "Corps étranger : quand pratiquer la manœuvre de Heimlich ?",
+      "answer": "Si la toux est inefficace, avec cyanose ou silence respiratoire. Si la toux est efficace : encourager à tousser. Nourrisson : claques dans le dos + compressions thoraciques.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_079",
+      "section": "maladies-cardio",
+      "question": "Quelle est la différence entre angor stable et angor instable ?",
+      "answer": "<strong>Stable</strong> : à l'effort, cède au repos ou à la trinitrine en 5-15 min.<br><strong>Instable</strong> : première douleur, au repos ou pour de petits efforts, plus forte, ne cède pas. URGENCE (pré-infarctus).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_080",
+      "section": "maladies-cardio",
+      "question": "Quels signes observés font penser à un infarctus ?",
+      "answer": "<div style='text-align: left;'>😓 Pâleur + sueurs froides<br>😮‍💨 Dyspnée, faiblesse majeure<br>✊ Signe de Levine (poing sur la poitrine)<br>💓 Pouls anormal (régulier ou irrégulier)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_081",
+      "section": "maladies-cardio",
+      "question": "Chez qui l'infarctus silencieux est-il plus fréquent ?",
+      "answer": "Femmes, diabétiques, personnes âgées, gros consommateurs d'alcool. Signes : dyspnée inhabituelle, fatigue extrême, malaise, nausées, hypotension.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_082",
+      "section": "maladies-cardio",
+      "question": "Aspirine en SCA : quelle dose et comment ?",
+      "answer": "<strong>~300 mg</strong>, à croquer et garder sous la langue, sans eau. Action en ~15 min. Si protocole et aucune contre-indication.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_083",
+      "section": "maladies-cardio",
+      "question": "Citez les contre-indications de l'aspirine.",
+      "answer": "<div style='text-align: left;'>🚫 Allergie aspirine/AINS<br>🚫 Ulcère actif, saignement actif<br>🚫 Chirurgie ou trauma récents<br>🚫 Grossesse (surtout 3e trimestre)<br>🚫 Asthme sensible à l'aspirine, troubles de la coagulation<br>🚫 Enfant (syndrome de Reye)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_084",
+      "section": "maladies-cardio",
+      "question": "Une douleur thoracique qui ne change pas à la respiration, à la position et à la palpation oriente vers ?",
+      "answer": "Une origine <strong>cardiaque</strong>. Une douleur qui augmente avec le mouvement, la respiration ou la palpation oriente plutôt vers le musculo-squelettique.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_085",
+      "section": "maladies-cardio",
+      "question": "Pouls : quand demander un avis médical immédiat ?",
+      "answer": "<strong>Régulier</strong> &lt;50 ou &gt;150 bpm.<br><strong>Irrégulier</strong> &lt;60 ou &gt;100 bpm.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_086",
+      "section": "maladies-cardio",
+      "question": "Quels sont les signes de l'œdème pulmonaire (OAP) ?",
+      "answer": "Dyspnée majeure, toux mousseuse (parfois rosée), angoisse/confusion, fatigue, œdèmes des jambes. Urgence vitale : appel, demi-assis, surveillance.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_087",
+      "section": "maladies-cardio",
+      "question": "Quel signe doit faire penser à une urgence de l'aorte ?",
+      "answer": "Douleur brutale, très intense, « déchirante » ou en coup de poignard (thorax, dos, abdomen), parfois masse pulsatile au ventre. 15/112 immédiat.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_088",
+      "section": "maladies-cardio",
+      "question": "Des constantes normales (TA 120/80, SpO2 99 %) excluent-elles un infarctus ?",
+      "answer": "<strong>Non.</strong> L'écoute et la logique clinique priment. Douleur thoracique = cardiaque jusqu'à preuve du contraire.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_089",
+      "section": "maladies-abdo",
+      "question": "Organes pleins vs creux : quel risque principal pour chacun ?",
+      "answer": "<strong>Pleins</strong> (foie, rate, reins, pancréas) : hémorragie.<br><strong>Creux</strong> (estomac, intestins, vessie, utérus) : perforation, péritonite.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_090",
+      "section": "maladies-abdo",
+      "question": "Comment évolue la douleur de l'appendicite ?",
+      "answer": "Elle débute au centre (autour du nombril) et migre <strong>en bas à droite</strong>. Avec fièvre, nausées, anorexie, douleur augmentée à la marche et à la toux.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_091",
+      "section": "maladies-abdo",
+      "question": "Quels sont les signes d'une occlusion intestinale ?",
+      "answer": "Douleurs crampiformes, vomissements (souvent bilieux), arrêt des gaz et des selles, ventre distendu.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_092",
+      "section": "maladies-abdo",
+      "question": "Qu'est-ce qu'un « ventre de bois » ?",
+      "answer": "Un abdomen dur (défense, contracture), signe de <strong>péritonite</strong>, avec douleur diffuse et douleur à la décompression.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_093",
+      "section": "maladies-abdo",
+      "question": "Hématémèse, méléna, rectorragie : définitions ?",
+      "answer": "<div style='text-align: left;'>🤮 Hématémèse : vomissement de sang (haute)<br>⚫ Méléna : selles noires (haute)<br>🔴 Rectorragie : sang rouge par l'anus (basse)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_094",
+      "section": "maladies-abdo",
+      "question": "Pourquoi allonger une femme enceinte sur le côté gauche ?",
+      "answer": "Pour éviter la compression de la <strong>veine cave inférieure</strong>, située à droite.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_095",
+      "section": "maladies-abdo",
+      "question": "Quelle différence entre uretère et urètre ?",
+      "answer": "<strong>Uretère</strong> : du rein à la vessie.<br><strong>Urètre</strong> : de la vessie à l'extérieur.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_096",
+      "section": "maladies-abdo",
+      "question": "Conduite à tenir devant un abdomen aigu instable (choc) ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Allonger + jambes surélevées<br>2️⃣ Oxygène haute concentration 10-15 L/min (selon protocole)<br>3️⃣ Rien par la bouche<br>4️⃣ Transport immédiat, prévenir l'hôpital<br>5️⃣ Réévaluation continue</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_097",
+      "section": "maladies-abdo",
+      "question": "Quels interdits devant une douleur abdominale ?",
+      "answer": "Ne rien donner à manger ni à boire, pas d'aspirine/AINS/paracétamol hors protocole, ne pas palper fort, ne pas poser de diagnostic, ne pas minimiser.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_098",
+      "section": "maladies-abdo",
+      "question": "Douleur lombaire + fièvre élevée et frissons : à quoi penser ?",
+      "answer": "<strong>Pyélonéphrite</strong> : urgence médicale, évacuation (drainage urgent si obstacle).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_099",
+      "section": "maladies-infectieux",
+      "question": "Quels sont les 3 modes de transmission des agents pathogènes ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Par le sang (sang-sang, sang-muqueuse)<br>2️⃣ Par les voies aériennes (gouttelettes, aérosols)<br>3️⃣ Par les sécrétions corporelles</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_100",
+      "section": "maladies-infectieux",
+      "question": "Quelle est la règle d'or du secouriste face au risque infectieux ?",
+      "answer": "Je ne me mets pas en danger. Au moindre doute : présomption d'exposition et procédures post-exposition. EPI : gants, masque, lunettes.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_101",
+      "section": "maladies-infectieux",
+      "question": "Hépatite B vs hépatite C : quelle différence de prévention ?",
+      "answer": "Hépatite B : vaccin très efficace, obligatoire pour les secouristes. Hépatite C : pas de vaccin (EPI, prudence avec les tranchants) ; environ 80 % de formes chroniques.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_102",
+      "section": "maladies-infectieux",
+      "question": "Que faire après une piqûre accidentelle avec une aiguille souillée ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Nettoyer, désinfecter<br>2️⃣ Alerter la hiérarchie<br>3️⃣ Urgences : TPE VIH (à démarrer en urgence, efficacité ~80 %) et suivi hépatites</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_103",
+      "section": "maladies-infectieux",
+      "question": "Dans le bilan ABCDE, quand donner de l'oxygène ?",
+      "answer": "Si SpO2 < 94 % ou en cas de détresse respiratoire (normale > 94 %).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_104",
+      "section": "maladies-infectieux",
+      "question": "Quel signe oriente vers une intoxication aux opiacés ?",
+      "answer": "Myosis serré (pupilles en tête d'épingle) avec respiration très lente.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_105",
+      "section": "maladies-infectieux",
+      "question": "Hyperglycémie ou hypoglycémie : comment les distinguer à la peau ?",
+      "answer": "Hyperglycémie : peau rouge et sèche, haleine acétonique. Hypoglycémie : peau pâle et moite, agressivité/confusion.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_106",
+      "section": "maladies-infectieux",
+      "question": "Quelle est la signature de l'embolie pulmonaire ?",
+      "answer": "Dyspnée très soudaine, douleur pleuritique, toux sèche, dans un contexte d'immobilisation (vol long, chirurgie, alitement) ou de phlébite.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_107",
+      "section": "maladies-infectieux",
+      "question": "Quelles sont les caractéristiques de la douleur d'infarctus ?",
+      "answer": "Douleur thoracique diffuse, serrante (signe de Levine), non influencée par la position ni la respiration, irradiant mâchoire, bras gauche, dos, estomac ; prolongée et non soulagée au repos.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_108",
+      "section": "maladies-infectieux",
+      "question": "Quel est le signe cardinal de l'appendicite ?",
+      "answer": "Une douleur qui migre du nombril vers la fosse iliaque droite.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_109",
+      "section": "maladies-victime-particuliere",
+      "question": "Quels sont les repères adultes de pouls, FR et SpO₂ ?",
+      "answer": "Pouls ~60–100 bpm, FR ~12–20/min, SpO₂ 95–100 % (vigilance sous 94 %).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_110",
+      "section": "maladies-victime-particuliere",
+      "question": "À partir de quel âge parle-t-on de personne âgée, puis vulnérable ?",
+      "answer": "Personne âgée à partir de 65 ans ; vulnérable à partir de 75 ans (risque de décompensation accru).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_111",
+      "section": "maladies-victime-particuliere",
+      "question": "Chez la personne âgée, quel petit changement de constante est un signe d'alerte majeur ?",
+      "answer": "Une légère hausse de la fréquence respiratoire (ex. : 22/min). Une fièvre même modérée (38,0 °C) peut aussi signer une infection sévère.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_112",
+      "section": "maladies-victime-particuliere",
+      "question": "Devant une confusion ou une chute chez un sujet âgé, à quoi faut-il penser ?",
+      "answer": "Au médicament (iatrogénie) : vérifier la liste et les changements récents de traitement.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_113",
+      "section": "maladies-victime-particuliere",
+      "question": "Fièvre chez le nourrisson : quelle est la règle absolue ?",
+      "answer": "Un enfant de moins de 3 mois avec une température ≥ 38 °C doit être vu en urgence à l'hôpital.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_114",
+      "section": "maladies-victime-particuliere",
+      "question": "Convulsions fébriles : tranche d'âge et critère d'urgence ?",
+      "answer": "Typiquement entre 6 mois et 6 ans. Si la crise dure plus de 5 minutes : transfert médicalisé.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_115",
+      "section": "maladies-victime-particuliere",
+      "question": "Mort subite du nourrisson : quelle conduite à tenir ?",
+      "answer": "Vous n'êtes jamais autorisé à ne rien faire : RCP immédiate jusqu'à l'arrivée d'un médecin, même si le corps est froid. Seul un médecin constate le décès. Aucun jugement envers les parents.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_116",
+      "section": "maladies-victime-particuliere",
+      "question": "Pourquoi l'enfant en hémorragie est-il trompeur ?",
+      "answer": "Il a moins de sang et compense très longtemps (cœur qui accélère), puis se dégrade brutalement.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_117",
+      "section": "maladies-victime-particuliere",
+      "question": "Quelle est la règle d'or face à une victime porteuse de handicap ?",
+      "answer": "Toujours impliquer le parent ou l'aidant : c'est l'expert de la victime. Il peut même réaliser un geste sous votre supervision.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_118",
+      "section": "maladies-plongee",
+      "question": "De combien augmente la pression en plongée en mer ?",
+      "answer": "D'environ 1 ATM tous les 10 m : 2 ATM à 10 m, 3 ATM à 20 m, 4 ATM à 30 m.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_119",
+      "section": "maladies-plongee",
+      "question": "Pourquoi les premiers mètres sont-ils les plus critiques ?",
+      "answer": "Le changement relatif de pression y est le plus marqué : la vitesse de descente et de remontée y est particulièrement critique.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_120",
+      "section": "maladies-plongee",
+      "question": "Qu'est-ce qu'un barotraumatisme ?",
+      "answer": "Une lésion due à une différence de pression entre une cavité aérienne (oreille, sinus, poumons, dents, masque) et la pression ambiante, faute d'équilibrage.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_121",
+      "section": "maladies-plongee",
+      "question": "Quel est le danger de la surpression pulmonaire à la remontée ?",
+      "answer": "Rupture alvéolaire → embolie gazeuse, avec atteinte neurologique possible pouvant mimer un AVC.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_122",
+      "section": "maladies-plongee",
+      "question": "Quelle est la cause de la maladie de décompression ?",
+      "answer": "Une remontée trop rapide : l'azote dissous n'est pas éliminé par les poumons et forme des bulles dans les tissus et le sang.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_123",
+      "section": "maladies-plongee",
+      "question": "Quand peuvent apparaître les signes de MDD ?",
+      "answer": "Immédiatement après la plongée ou plusieurs heures plus tard.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_124",
+      "section": "maladies-plongee",
+      "question": "À partir de quelle profondeur survient la narcose des profondeurs ?",
+      "answer": "En moyenne vers 30 m (≈ 4 ATM) : altération du jugement par l'effet narcotique de l'azote.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_125",
+      "section": "maladies-plongee",
+      "question": "Quelle est la prise en charge d'un accident de plongée sur le terrain ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Bilan ABCDE, réanimation si besoin<br>2️⃣ Oxygène à haute concentration<br>3️⃣ Lutte contre l'hypothermie<br>4️⃣ Récupérer l'ordinateur de plongée<br>5️⃣ Caisson hyperbare si indiqué</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_126",
+      "section": "maladies-plongee",
+      "question": "Comment agit le caisson hyperbare ?",
+      "answer": "En augmentant la pression ambiante : il réduit le volume des bulles d'azote et diminue les zones ischémiques.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_127",
+      "section": "trauma-intro",
+      "question": "Qu'est-ce qu'un traumatisme ?",
+      "answer": "Une lésion des tissus causée par une énergie <strong>cinétique</strong> (mouvement) ou <strong>thermique</strong> (brûlure, gelure). Atteinte physique, pas psychique, pas forcément hémorragique.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_128",
+      "section": "trauma-intro",
+      "question": "Que dit la 1re loi de Newton appliquée à un choc frontal ?",
+      "answer": "La voiture s'arrête, le corps continue jusqu'au volant, puis les organes continuent jusqu'à la paroi (thorax, crâne) : lésions internes sans forcément de trace visible.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_129",
+      "section": "trauma-intro",
+      "question": "Airbag déclenché : que suspecter ?",
+      "answer": "Une décélération brutale → trauma <strong>crânien, rachidien, cervical</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_130",
+      "section": "trauma-intro",
+      "question": "Pare-brise en toile d'araignée / volant déformé : que suspecter ?",
+      "answer": "<div style='text-align: left;'>🕸️ Pare-brise : trauma crânien, cervical, lésions du visage<br>🛞 Volant déformé : trauma thoracique et abdominal</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_131",
+      "section": "trauma-intro",
+      "question": "Pourquoi le blouson en cuir du motard est-il un piège ?",
+      "answer": "Il est imperméable : une hémorragie peut rester cachée dessous. Il faut couper si nécessaire et bien déshabiller (le E).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_132",
+      "section": "trauma-intro",
+      "question": "Quelle hauteur de chute rend un traumatisme sévère ?",
+      "answer": "Au-delà de <strong>3 fois la taille</strong> de la victime. Toutes les lésions restent possibles même s'il est tombé sur les pieds.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_133",
+      "section": "trauma-intro",
+      "question": "Hémorragie interne suspectée : quand évacuer ?",
+      "answer": "Tout de suite : <strong>sans attendre les signes</strong>, qui apparaissent souvent très tard.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_134",
+      "section": "trauma-intro",
+      "question": "Quelles sont les 4 types de lésions d'une explosion ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Primaires : onde de choc<br>2️⃣ Secondaires : éclats, projectiles, clous<br>3️⃣ Tertiaires : projection contre un obstacle<br>4️⃣ Quaternaires : brûlures, inhalation de fumées</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_135",
+      "section": "trauma-intro",
+      "question": "Explosion : quels organes sont les plus sensibles à l'onde de choc ?",
+      "answer": "Les organes contenant de l'air : <strong>poumons, tympans, intestins</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_136",
+      "section": "trauma-intro",
+      "question": "Que faire face à un objet planté ?",
+      "answer": "On ne le retire <strong>jamais</strong> et on adapte la compression en conséquence.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_137",
+      "section": "trauma-prise-en-charge",
+      "question": "Dans quelle phase de mortalité le secouriste est-il le plus utile ?",
+      "answer": "La <strong>phase précoce</strong> (minutes à heures) : hémorragie souvent interne, hypoxie, choc hypovolémique.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_138",
+      "section": "trauma-prise-en-charge",
+      "question": "Quel est le compromis PHTLS ?",
+      "answer": "Le <strong>vital se fait sur place</strong>, le moins urgent pendant le transport ou à l'hôpital. Ni « stay and play », ni « scoop and run ».",
+      "difficulty": 0
+    },
+    {
+      "id": "card_139",
+      "section": "trauma-prise-en-charge",
+      "question": "Que signifie XABCDE ?",
+      "answer": "<div style='text-align: left;'>X : eXsanguination (hémorragie massive)<br>A : Airway + rachis cervical<br>B : Breathing<br>C : Circulation<br>D : Disability (neuro)<br>E : Exposure</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_140",
+      "section": "trauma-prise-en-charge",
+      "question": "Arrêt cardiaque + saignement massif : que faire en premier ?",
+      "answer": "Arrêter le saignement d'abord. À deux, on fait les deux en même temps.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_141",
+      "section": "trauma-prise-en-charge",
+      "question": "Pourquoi la subluxation mandibulaire plutôt que la bascule de tête ?",
+      "answer": "La bascule de la tête est dangereuse en cas de lésion cervicale ; la subluxation libère les voies aériennes sans bouger la tête ni le cou.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_142",
+      "section": "trauma-prise-en-charge",
+      "question": "Quelle SpO2 viser au B ? Quand envisager le BAVU ?",
+      "answer": "SpO2 <strong>≥ 94 %</strong>. BAVU à envisager chez l'inconscient avec FR &lt; 10 ou &gt; 20.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_143",
+      "section": "trauma-prise-en-charge",
+      "question": "Où chercher une hémorragie interne au C ?",
+      "answer": "Abdomen, bassin, cuisse. Suspicion → évacuation dès la fin du bilan primaire.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_144",
+      "section": "trauma-prise-en-charge",
+      "question": "Que veut dire AVPU ?",
+      "answer": "<div style='text-align: left;'>A : Alerte (conscient)<br>V : répond à la Voix<br>P : répond à la douleur (Pain)<br>U : aucune réponse (inconscient)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_145",
+      "section": "trauma-prise-en-charge",
+      "question": "Quels sont les critères d'un blessé instable ?",
+      "answer": "Détresse respiratoire, hémorragie non contrôlée, signes de choc, altération de conscience, ou toute anomalie XABCD → évacuation immédiate.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_146",
+      "section": "trauma-prise-en-charge",
+      "question": "Quelles sont les 2 règles d'évacuation ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Cinématique importante, ou accident avec décès ou blessé grave<br>2️⃣ Femme enceinte victime d'un accident ou d'un trauma contondant</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_147",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Qu'est-ce que l'état de choc ?",
+      "answer": "Une insuffisance de perfusion et/ou d'oxygénation des organes vitaux. État physiologique, pas psychique.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_148",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Quels sont les 3 facteurs d'une bonne perfusion ?",
+      "answer": "<div style='text-align: left;'>V : Volume sanguin (5 à 6 L chez l'adulte)<br>T : Tonus vasculaire<br>D : Débit cardiaque</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_149",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Quel est le premier signe du choc ?",
+      "answer": "La <strong>tachycardie</strong>. Indicative seulement : le pouls seul ne confirme ni n'exclut un choc.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_150",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Une tension normale exclut-elle un choc ?",
+      "answer": "Non. Au début le corps compense ; quand la tension chute, on est déjà en phase <strong>décompensée</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_151",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Associe chaque type de choc à son facteur V·T·D.",
+      "answer": "<div style='text-align: left;'>Hypovolémique → V<br>Cardiogénique → D<br>Obstructif → D<br>Distributif (anaphylactique, septique, neurogène) → T</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_152",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Quelle particularité du pouls dans le choc neurogène ?",
+      "answer": "Fréquence cardiaque <strong>normale ou basse</strong> (bradycardie) : pas de tachycardie. Peau rouge, chaude, sèche sous la lésion.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_153",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Où utilise-t-on le packing ?",
+      "answer": "Zones jonctionnelles : <strong>cou, creux de l'aisselle, pli de l'aine</strong>. Compression ~3 min avec gaze hémostatique, ~10 min sinon.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_154",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Quelles sont les 4 étapes de pose du garrot ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Le plus haut possible, à la racine du membre<br>2️⃣ Serrer au maximum puis jusqu'à l'arrêt du saignement<br>3️⃣ Vérifier l'absence de pouls distal<br>4️⃣ Noter l'heure (format 24 h) sur le garrot ou le front</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_155",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Quel garrot pour la cuisse ?",
+      "answer": "Le <strong>garrot tourniquet</strong> ; en improvisé, le <strong>garrot russe</strong> (tissu + tige). Pas de garrot caoutchouc ni hollandais sur la cuisse.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_156",
+      "section": "trauma-chocs-hemorragies",
+      "question": "Comment conditionner un doigt amputé ?",
+      "answer": "Rincé au sérum phy s'il est souillé, dans un sac propre fermé, placé dans un second sac ou récipient avec eau froide ou glace. <strong>Jamais de contact direct avec la glace.</strong>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_157",
+      "section": "trauma-visage-cou",
+      "question": "Quelle est la 1re cause de décès en traumatologie ?",
+      "answer": "Le <strong>traumatisme crânien</strong>, avec un risque majeur pour A et B.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_158",
+      "section": "trauma-visage-cou",
+      "question": "Que contient le LCR ? (question d'examen)",
+      "answer": "Glucose, protéines, quelques globules blancs, mais <strong>pas de globules rouges</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_159",
+      "section": "trauma-visage-cou",
+      "question": "Qu'est-ce que le coup et contrecoup ?",
+      "answer": "Le cerveau heurte la face interne du crâne (1re lésion) puis rebondit contre la paroi opposée (2e lésion) : deux zones touchées pour un seul choc.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_160",
+      "section": "trauma-visage-cou",
+      "question": "Signes précoces et tardifs d'une fracture de la base du crâne ?",
+      "answer": "<div style='text-align: left;'>⚡ Précoces : sang ou liquide clair (LCR) par oreilles, nez, bouche<br>🕐 Tardifs : hématome en lunettes, hématome rétro-auriculaire</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_161",
+      "section": "trauma-visage-cou",
+      "question": "Quelle est la triade de Cushing ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Pouls ↓ (bradycardie)<br>2️⃣ Respiration irrégulière (ataxique)<br>3️⃣ Tension ↑ (hypertension)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_162",
+      "section": "trauma-visage-cou",
+      "question": "Trauma crânien + état de choc : quels signes dominent ?",
+      "answer": "Les signes du <strong>choc</strong> (tachycardie, hypotension) dominent et masquent ceux du traumatisme crânien.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_163",
+      "section": "trauma-visage-cou",
+      "question": "Convulsions après un traumatisme crânien : que suspecter ?",
+      "answer": "Une <strong>hémorragie intracérébrale</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_164",
+      "section": "trauma-visage-cou",
+      "question": "Anisocorie chez un traumatisé : que faire ?",
+      "answer": "Demander s'il connaît ce phénomène. Si non → considérer un traumatisme crânien non identifié, même si la cinématique semble légère.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_165",
+      "section": "trauma-visage-cou",
+      "question": "Peut-on retirer seul le casque d'un motard ?",
+      "answer": "Non : <strong>toujours à 2</strong>. Seul, on ouvre la visière (respiration, contact, AVPU).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_166",
+      "section": "trauma-visage-cou",
+      "question": "Écoulement de sang ou de LCR par l'oreille : que faire ?",
+      "answer": "Ne pas boucher : couvrir d'une compresse stérile sans comprimer.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_167",
+      "section": "trauma-thorax",
+      "question": "Combien de paires de côtes, et lesquelles sont flottantes ?",
+      "answer": "12 paires : 7 vraies, 5 fausses dont les <strong>2 dernières flottantes</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_168",
+      "section": "trauma-thorax",
+      "question": "Fracture des côtes 1 et 2 / des côtes basses : que signifie-t-elle ?",
+      "answer": "<div style='text-align: left;'>💥 Côtes 1-2 : choc très violent<br>🫃 Côtes basses : suspecter une lésion du foie ou de la rate</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_169",
+      "section": "trauma-thorax",
+      "question": "Qu'est-ce qu'un volet costal et son signe typique ?",
+      "answer": "Au moins 2 fractures sur au moins 2 côtes voisines. Signe : <strong>respiration paradoxale</strong> (le segment rentre à l'inspiration, sort à l'expiration).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_170",
+      "section": "trauma-thorax",
+      "question": "Quelles sont les 3 formes de pneumothorax ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Fermé (contondant, sans plaie)<br>2️⃣ Ouvert (plaie)<br>3️⃣ Sous tension (valve : l'air entre et ne ressort plus) = urgence vitale</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_171",
+      "section": "trauma-thorax",
+      "question": "Signes du pneumothorax sous tension ?",
+      "answer": "Plaie soufflante, hypoxie, détresse respiratoire, trachée déviée vers le côté sain, emphysème sous-cutané, jugulaires gonflées, tachycardie, hypotension.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_172",
+      "section": "trauma-thorax",
+      "question": "Quelle différence principale entre hémothorax et pneumothorax ?",
+      "answer": "Les <strong>signes de choc</strong> : jusqu'à ~2,5 à 3 L de sang par côté dans l'hémothorax.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_173",
+      "section": "trauma-thorax",
+      "question": "Comment fixer un pansement thoracique improvisé ?",
+      "answer": "Sur <strong>3 côtés</strong>, le 4e fait clapet. Jamais les 4 côtés : on créerait un pneumothorax sous tension.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_174",
+      "section": "trauma-thorax",
+      "question": "Combien de sang suffit pour une tamponnade ?",
+      "answer": "<strong>200 à 300 mL</strong> dans le péricarde → remplissage ↓ → débit ↓ → choc.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_175",
+      "section": "trauma-thorax",
+      "question": "Pourquoi être prudent avec le BAVU en cas de pneumothorax ?",
+      "answer": "Pousser de l'air sous pression peut l'aggraver en <strong>pneumothorax sous tension</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_176",
+      "section": "trauma-abdomen",
+      "question": "Quelle est la règle d'or du traumatisme abdominal ?",
+      "answer": "Signes de choc sans cause évidente = <strong>hémorragie interne jusqu'à preuve du contraire</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_177",
+      "section": "trauma-abdomen",
+      "question": "Organes pleins vs creux : quel danger pour chacun ?",
+      "answer": "<div style='text-align: left;'>🩸 Pleins (foie, rate, pancréas, reins) : ça saigne → choc<br>🦠 Creux (estomac, intestins, vessie…) : ça s'infecte → péritonite, sepsis</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_178",
+      "section": "trauma-abdomen",
+      "question": "Quelles membranes entourent cerveau, poumons, cœur et abdomen ?",
+      "answer": "<div style='text-align: left;'>Méninges → méningite<br>Plèvre → pleurésie<br>Péricarde → péricardite<br>Péritoine → péritonite</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_179",
+      "section": "trauma-abdomen",
+      "question": "Combien de sang l'abdomen peut-il contenir sans signe extérieur ?",
+      "answer": "Environ <strong>1,5 L</strong> (valeur à vérifier avec le formateur).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_180",
+      "section": "trauma-abdomen",
+      "question": "Quels sont les signes évocateurs d'un traumatisme abdominal ?",
+      "answer": "Traces sur le ventre (bleus, marque de ceinture), abdomen dur et douloureux, position antalgique, signes de choc.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_181",
+      "section": "trauma-abdomen",
+      "question": "Quels sont les interdits face à un traumatisé abdominal ?",
+      "answer": "<div style='text-align: left;'>🔪 Ne jamais retirer un corps étranger<br>🚱 Rien à manger ni à boire<br>🙅 Ne pas forcer à changer de position</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_182",
+      "section": "trauma-abdomen",
+      "question": "Éviscération : que faire ?",
+      "answer": "<div style='text-align: left;'>❌ Ne jamais remettre les organes<br>1️⃣ Couvrir (pansement stérile humide)<br>2️⃣ Humidifier en continu<br>3️⃣ Ne pas comprimer<br>4️⃣ Réchauffer (couverture de survie)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_183",
+      "section": "trauma-abdomen",
+      "question": "Selles rouges vs noires : quelle origine ?",
+      "answer": "Rouge (rectorragie) = saignement <strong>bas</strong>. Noir (méléna) = saignement <strong>haut</strong>, sang digéré.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_184",
+      "section": "trauma-squelette",
+      "question": "Qu'est-ce qu'une fracture ouverte ?",
+      "answer": "Une fracture accompagnée d'une <strong>plaie</strong> : l'intérieur du corps est en contact avec l'air et ses bactéries.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_185",
+      "section": "trauma-squelette",
+      "question": "Quels sont les 5 contrôles à faire sur le membre atteint, avant et après l'immobilisation ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Pouls<br>2️⃣ Coloration<br>3️⃣ Température<br>4️⃣ Sensibilité<br>5️⃣ Motricité</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_186",
+      "section": "trauma-squelette",
+      "question": "Fracture d'un os ou traumatisme d'une articulation : qu'est-ce que j'immobilise ?",
+      "answer": "<div style='text-align: left;'>🦴 Fracture d'un os : l'articulation au-dessus et celle en dessous<br>🔗 Traumatisme d'une articulation : les os au-dessus et en dessous</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_187",
+      "section": "trauma-squelette",
+      "question": "Fracture ou entorse : comment prendre en charge une victime qui présente des signes de traumatisme de l'appareil locomoteur ?",
+      "answer": "Comme une <strong>fracture</strong>. On ne peut pas exclure une fracture sur le terrain : le diagnostic relève uniquement du médecin.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_188",
+      "section": "trauma-squelette",
+      "question": "Pas de pouls sur le membre avant l'immobilisation : que suspecter et que faire ?",
+      "answer": "Une <strong>obstruction vasculaire</strong> : évacuation urgente.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_189",
+      "section": "trauma-squelette",
+      "question": "Pourquoi les fractures du fémur et du bassin sont-elles graves ?",
+      "answer": "Elles témoignent d'une cinématique importante, avec un risque de lésion des gros vaisseaux et d'<strong>état de choc</strong> (fémur : environ 1 à 1,5 L de sang perdu, bassin davantage).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_190",
+      "section": "trauma-squelette",
+      "question": "SAM SPLINT : sur quoi façonne-t-on l'attelle, et que faire si quelque chose change après la pose ?",
+      "answer": "On la façonne sur un <strong>membre similaire</strong> (sain), jamais sur le membre blessé. Si coloration, sensibilité ou motricité changent après la pose : <strong>retirer immédiatement</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_191",
+      "section": "trauma-squelette",
+      "question": "Luxation : peut-on remettre l'articulation en place ?",
+      "answer": "<strong>Jamais</strong>. On immobilise dans la position trouvée : réduire une luxation est un geste médical.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_192",
+      "section": "trauma-rachis",
+      "question": "Lésion primaire ou secondaire : laquelle est le rôle du secouriste ?",
+      "answer": "La <strong>lésion secondaire</strong> : la vertèbre est fracturée mais la moelle n'est pas encore touchée. Un mouvement imprudent peut provoquer l'atteinte. La lésion primaire survient au choc et on ne peut rien y faire.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_193",
+      "section": "trauma-rachis",
+      "question": "Que peut provoquer une section de la moelle entre C1 et C5 ?",
+      "answer": "Un <strong>arrêt respiratoire</strong> : la victime reste consciente mais ne peut plus respirer seule, il faut la ventiler (nerf phrénique : C3, 4, 5).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_194",
+      "section": "trauma-rachis",
+      "question": "Quels sont les signes du choc neurogène ?",
+      "answer": "<div style='text-align: left;'>🔴 Peau rouge, chaude et sèche sous la lésion<br>💓 Pouls normal ou lent (pas de tachycardie)<br>📉 Tension basse</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_195",
+      "section": "trauma-rachis",
+      "question": "Pourquoi le collier cervical seul ne remplace-t-il pas le maintien de la tête ?",
+      "answer": "Il empêche la flexion et l'extension, mais <strong>pas les mouvements latéraux</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_196",
+      "section": "trauma-rachis",
+      "question": "Dans quels cas j'immobilise même sans signe ni plainte ?",
+      "answer": "<div style='text-align: left;'>Quand les plaintes ne sont pas fiables :<br>🧠 Altération de la conscience<br>🍺 Alcool ou drogues<br>🤕 Autre lésion douloureuse qui détourne l'attention<br>🗣️ Difficultés de communication</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_197",
+      "section": "trauma-rachis",
+      "question": "Quel pourcentage des traumatismes du rachis touche le rachis cervical ? Et le risque d'une 2e fracture ?",
+      "answer": "<strong>55 %</strong> touchent le rachis cervical. <strong>+10 %</strong> de risque d'une 2e fracture vertébrale quand on en trouve une.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_198",
+      "section": "trauma-rachis",
+      "question": "Quelles sont les 3 étapes de l'évaluation neurologique (étape D) ?",
+      "answer": "<div style='text-align: left;'>1️⃣ Motricité : bras, doigts, jambes, orteils<br>2️⃣ Sensibilité sur tout le corps<br>3️⃣ Réévaluer après immobilisation, chaque déplacement et à l'arrivée à l'hôpital</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_199",
+      "section": "trauma-rachis",
+      "question": "Victime dans un véhicule : par où accéder, et que faire avant de la sortir ?",
+      "answer": "Si possible par l'<strong>arrière</strong>, pour maintenir la tête sans qu'elle se retourne. Contrôler une <strong>hémorragie massive (X)</strong> avant de la sortir. Véhicule couché sur le côté : ne pas extraire, attendre les pompiers.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_200",
+      "section": "trauma-soins-complementaires",
+      "question": "Pourquoi ne retire-t-on jamais un corps étranger fiché ?",
+      "answer": "<div style='text-align: left;'>🧶 Il peut être emmêlé avec vaisseaux, nerfs ou tendons<br>💍 Il peut avoir entraîné d'autres éléments dans la plaie<br>🩸 Il peut boucher le vaisseau qu'il a déchiré : le retirer déclenche une hémorragie</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_201",
+      "section": "trauma-soins-complementaires",
+      "question": "Corps étranger fiché avec hémorragie massive : que faire ?",
+      "answer": "Poser un <strong>garrot</strong>, pas de compression directe sur la plaie (pour ne pas déplacer le corps étranger), puis évacuer rapidement.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_202",
+      "section": "trauma-soins-complementaires",
+      "question": "Épistaxis : quelle conduite à tenir ?",
+      "answer": "Pencher la tête <strong>en avant</strong> et comprimer la partie souple du nez, juste sous la partie osseuse.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_203",
+      "section": "trauma-soins-complementaires",
+      "question": "Combien de temps refroidir une brûlure, et quand ?",
+      "answer": "À l'eau courante ou avec une solution stérile pour perfusion, <strong>15 à 20 min</strong>, dans l'heure qui suit la brûlure.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_204",
+      "section": "trauma-soins-complementaires",
+      "question": "Règle des 9 : quelle surface représente la paume de la main de la victime ? Et la tête d'un nourrisson ?",
+      "answer": "Paume ≈ <strong>1 %</strong>. Tête du nourrisson : <strong>18 %</strong> (enfant 12 %, adulte 9 %).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_205",
+      "section": "trauma-soins-complementaires",
+      "question": "Compte-t-on le 1er degré dans le calcul de la surface brûlée ?",
+      "answer": "<strong>Non</strong>, le 1er degré n'est pas compté.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_206",
+      "section": "trauma-soins-complementaires",
+      "question": "Que ne faut-il jamais faire sur une brûlure ?",
+      "answer": "<div style='text-align: left;'>❌ Arracher ce qui est collé à la peau<br>❌ Glace ou froid extrême<br>❌ Pommade ou médicament<br>❌ Percer les cloques</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_207",
+      "section": "trauma-soins-complementaires",
+      "question": "Une personne sort d'un lieu en feu et dit aller bien. Quels signes imposent un renfort ALS ?",
+      "answer": "Au moins un de : <strong>traces de suie</strong> dans la bouche ou le nez, <strong>voix rauque</strong>, <strong>toux</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_208",
+      "section": "trauma-soins-complementaires",
+      "question": "Pourquoi une brûlure circulaire est-elle dangereuse ?",
+      "answer": "L'escarre rigide qui fait le tour du membre ou du thorax agit comme un <strong>garrot naturel</strong> : l'œdème bloque le retour veineux puis le flux artériel.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_209",
+      "section": "trauma-noyade-electrisation",
+      "question": "Qu'est-ce que la noyade ?",
+      "answer": "Une <strong>détresse respiratoire</strong> qui suit une immersion ou une submersion.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_210",
+      "section": "trauma-noyade-electrisation",
+      "question": "Noyade : quels sont les 2 interdits ?",
+      "answer": "<div style='text-align: left;'>❌ Comprimer l'abdomen pour faire sortir l'eau<br>❌ Retourner la victime pour vider l'eau des poumons</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_211",
+      "section": "trauma-noyade-electrisation",
+      "question": "Noyade en arrêt cardiaque : quelles sont les 4 étapes ?",
+      "answer": "<div style='text-align: left;'>1️⃣ S'éloigner de l'eau<br>2️⃣ RCP immédiate, ventilations précoces<br>3️⃣ DAE rapidement (s'écarter : victime et sol mouillés)<br>4️⃣ Surveiller les sécrétions, protéger le rachis</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_212",
+      "section": "trauma-noyade-electrisation",
+      "question": "Pourquoi la victime de noyade risque-t-elle de vomir ?",
+      "answer": "Le réflexe de déglutition persiste après la perte de connaissance : elle avale de l'eau, l'estomac se distend, d'où un risque de vomissement et d'inhalation.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_213",
+      "section": "trauma-noyade-electrisation",
+      "question": "Électrisation, victime inconsciente : quelle est la première action ?",
+      "answer": "La <strong>mise hors tension</strong> avant de toucher la victime (sinon, matériau isolant). Puis DAE rapidement : risque élevé de FV.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_214",
+      "section": "trauma-noyade-electrisation",
+      "question": "Électrisé qui semble aller bien : que faire ?",
+      "answer": "<strong>Évacuation rapide vers l'hôpital</strong> : les lésions sont surtout internes, et les troubles du rythme peuvent survenir dans les heures qui suivent.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_215",
+      "section": "trauma-noyade-electrisation",
+      "question": "Électrisation ou électrocution : quelle différence ?",
+      "answer": "Électrisation : passage du courant dans le corps, quelles qu'en soient les conséquences. Électrocution : électrisation <strong>mortelle</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_216",
+      "section": "trauma-noyade-electrisation",
+      "question": "Les 5 insufflations initiales en cas de noyade : les fait-on chez United Hatzalah ?",
+      "answer": "<strong>Non</strong>. C'est le protocole français. Nous appliquons le protocole israélien ; à connaître seulement pour ne pas être surpris face à une équipe française.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_217",
+      "section": "trauma-climatiques",
+      "question": "Quelle est la plage de température optimale de l'organisme ?",
+      "answer": "<strong>36,5 – 37,5 °C</strong>. Une variation d'environ ± 2 °C perturbe le fonctionnement normal.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_218",
+      "section": "trauma-climatiques",
+      "question": "Coup de chaleur : définition et seuil de température ?",
+      "answer": "Défaillance de la thermorégulation : l'organisme produit et accumule plus de chaleur qu'il n'en élimine. Température rectale <strong>> 40,5 °C</strong>.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_219",
+      "section": "trauma-climatiques",
+      "question": "Coup de chaleur : quel est l'élément majeur de l'évaluation ?",
+      "answer": "L'<strong>état de conscience</strong> et les troubles neurologiques ou cognitifs. Sans prise en charge rapide, il peut être mortel.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_220",
+      "section": "trauma-climatiques",
+      "question": "Déshydratation avec vomissements : fait-on boire ?",
+      "answer": "<strong>Non</strong> : boire peut provoquer de nouveaux vomissements et augmenter le risque d'inhalation.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_221",
+      "section": "trauma-climatiques",
+      "question": "Hypothermie : définition et degrés ?",
+      "answer": "<div style='text-align: left;'>Température centrale < 35 °C<br>🟡 Légère : 32 – 35 °C<br>🟠 Modérée : 28 – 32 °C<br>🔴 Sévère : 24 – 28 °C<br>⚫ Profonde : < 24 °C</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_222",
+      "section": "trauma-climatiques",
+      "question": "Hypothermie : quels sont les interdits ?",
+      "answer": "<div style='text-align: left;'>❌ Solutés froids<br>❌ Alcool ou caféine<br>❌ Laisser fumer<br>❌ Mouvements brusques (risque de fibrillation)</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_223",
+      "section": "trauma-climatiques",
+      "question": "Gelure : la douleur diminue. Est-ce une amélioration ?",
+      "answer": "<strong>Non</strong> : la zone est devenue insensible.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_224",
+      "section": "trauma-climatiques",
+      "question": "Gelures : quand ne doit-on pas réchauffer, et comment réchauffer ?",
+      "answer": "Pas de réchauffement s'il existe un <strong>risque de regel</strong>. Sinon : antalgique avant le dégel, zone plongée dans l'<strong>eau tiède</strong>, sans masser ni frotter.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_225",
+      "section": "trauma-animaux",
+      "question": "Quelle est la règle face à toute morsure d'animal ?",
+      "answer": "Toute morsure est une <strong>exposition potentielle à la rage</strong>, jusqu'à preuve du contraire.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_226",
+      "section": "trauma-animaux",
+      "question": "Rage : quelle est la durée d'incubation, et pourquoi est-elle importante ?",
+      "answer": "<strong>10 jours à 1 an</strong>. C'est la fenêtre où une prise en charge peut encore empêcher l'évolution : une fois les symptômes apparus, la rage est mortelle.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_227",
+      "section": "trauma-animaux",
+      "question": "Envenimation : que ne faut-il jamais faire ?",
+      "answer": "<div style='text-align: left;'>❌ Poser un garrot<br>❌ Inciser<br>❌ Aspirer le venin<br>❌ Capturer l'animal<br>❌ Donner à boire ou à manger</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_228",
+      "section": "trauma-animaux",
+      "question": "Envenimation : toutes les combien trace-t-on les limites de la zone atteinte ?",
+      "answer": "Toutes les <strong>15 min</strong>, au stylo sur la peau, avec l'heure.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_229",
+      "section": "trauma-animaux",
+      "question": "Quel serpent cause environ 95 % des morsures en Israël ?",
+      "answer": "La <strong>vipère de Palestine</strong> (צפע מצוי). 200 à 300 morsures par an, surtout d'avril à septembre.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_230",
+      "section": "trauma-animaux",
+      "question": "Comment retirer un dard d'abeille ?",
+      "answer": "Le <strong>racler</strong> avec une carte ou un objet rigide, sans le saisir pour le tirer. Puis refroidir la zone.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_231",
+      "section": "trauma-animaux",
+      "question": "Oursin, poisson-lion, raie : quel est le point commun de la prise en charge ?",
+      "answer": "L'<strong>eau chaude</strong> (le venin est détruit par la chaleur).",
+      "difficulty": 0
+    },
+    {
+      "id": "card_232",
+      "section": "trauma-animaux",
+      "question": "Méduse : avec quoi rincer ?",
+      "answer": "À l'<strong>eau de mer</strong>, jamais à l'eau douce (elle fait éclater les cellules urticantes). Ne pas frotter.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_233",
+      "section": "trauma-animaux",
+      "question": "Raie : retire-t-on l'aiguillon fiché ?",
+      "answer": "<strong>Non</strong> : sa structure dentelée peut provoquer des déchirures et des lésions vasculaires et nerveuses au retrait.",
       "difficulty": 0
     }
   ]

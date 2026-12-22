@@ -1472,11 +1472,11 @@ function shuffle() {
             const now = new Date().toLocaleDateString('fr-FR', { day: '2-digit', month: 'long', year: 'numeric' });
             let html = `<div class="print-doc-title"><h1>🚑 PSE1/PSE2 — United Hatzalah Révisions</h1><p>Imprimé le ${now}</p></div>`;
 
-            const sectionOrder = ['intro', 'biologie', 'nerveux', 'respiratoire', 'cardio', 'bilan', 'traitement', 'urgences'];
-
             if (selections.includes('quickreview')) html += buildQuickReviewPrint();
-            sectionOrder.forEach(key => {
-                if (selections.includes(key) && content[key]) html += buildSectionPrint(key);
+            // Imprime chaque partie cochée avec tous ses sous-modules (clés "partie-xxx"), dans l'ordre du contenu
+            Object.keys(content).forEach(key => {
+                const parent = selections.find(sel => key === sel || key.startsWith(sel + '-'));
+                if (parent) html += buildSectionPrint(key);
             });
             if (selections.includes('flashcards')) html += buildFlashcardsPrint();
 

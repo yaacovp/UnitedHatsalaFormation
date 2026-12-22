@@ -77,6 +77,32 @@
             <div class="nav-sub-item" data-section="urgences-inconsciente">Victime inconsciente</div>
             <div class="nav-sub-item" data-section="urgences-convulsions">Convulsions</div>
             <div class="nav-sub-item" data-section="urgences-remise">Transmission aux secours</div>
+
+            <div class="nav-item" data-section="reanimation">💓 Réanimation</div>
+            <div class="nav-sub-item" data-section="reanimation-intro">Réanimation : bases et RCP</div>
+            <div class="nav-item" data-section="maladies">🩺 Maladies (urgences médicales)</div>
+            <div class="nav-sub-item" data-section="maladies-convulsion-syncope">Convulsions, syncope et diabète</div>
+            <div class="nav-sub-item" data-section="maladies-neuro">Urgences neurologiques : AVC et AIT</div>
+            <div class="nav-sub-item" data-section="maladies-diabete-intox">Diabète & intoxications</div>
+            <div class="nav-sub-item" data-section="maladies-respi">Urgences respiratoires</div>
+            <div class="nav-sub-item" data-section="maladies-cardio">Urgences cardiaques</div>
+            <div class="nav-sub-item" data-section="maladies-abdo">Urgences abdominales</div>
+            <div class="nav-sub-item" data-section="maladies-infectieux">Maladies infectieuses & bilan ABCDE</div>
+            <div class="nav-sub-item" data-section="maladies-victime-particuliere">La victime particulière</div>
+            <div class="nav-sub-item" data-section="maladies-plongee">Accidents de plongée</div>
+            <div class="nav-item" data-section="trauma">🚑 Traumatologie</div>
+            <div class="nav-sub-item" data-section="trauma-intro">Introduction à la traumatologie</div>
+            <div class="nav-sub-item" data-section="trauma-prise-en-charge">Approche du patient traumatisé</div>
+            <div class="nav-sub-item" data-section="trauma-chocs-hemorragies">Choc & hémorragies</div>
+            <div class="nav-sub-item" data-section="trauma-visage-cou">Traumatismes de la tête, du visage & du cou</div>
+            <div class="nav-sub-item" data-section="trauma-thorax">Traumatismes thoraciques</div>
+            <div class="nav-sub-item" data-section="trauma-abdomen">Traumatismes abdominaux</div>
+            <div class="nav-sub-item" data-section="trauma-squelette">Traumatismes du squelette</div>
+            <div class="nav-sub-item" data-section="trauma-rachis">Traumatismes du rachis</div>
+            <div class="nav-sub-item" data-section="trauma-soins-complementaires">Soins complémentaires : plaies et brûlures</div>
+            <div class="nav-sub-item" data-section="trauma-noyade-electrisation">Noyade et électrisation</div>
+            <div class="nav-sub-item" data-section="trauma-climatiques">Traumatismes climatiques</div>
+            <div class="nav-sub-item" data-section="trauma-animaux">Traumatismes liés aux animaux</div>
         </div>
 
         <div class="nav-section nav-section-tools">
@@ -194,6 +220,15 @@
                 </button>
                 <button onclick="filterCards('cardio')" id="filter-cardio" class="fc-filter-btn" style="padding: 8px 16px; background: var(--bg-card); color: var(--text-primary); border: 2px solid var(--border); border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;">
                     Cardio
+                </button>
+                <button onclick="filterCards('reanimation')" id="filter-reanimation" class="fc-filter-btn" style="padding: 8px 16px; background: var(--bg-card); color: var(--text-primary); border: 2px solid var(--border); border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;">
+                    Réa
+                </button>
+                <button onclick="filterCards('maladies')" id="filter-maladies" class="fc-filter-btn" style="padding: 8px 16px; background: var(--bg-card); color: var(--text-primary); border: 2px solid var(--border); border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;">
+                    Maladies
+                </button>
+                <button onclick="filterCards('trauma')" id="filter-trauma" class="fc-filter-btn" style="padding: 8px 16px; background: var(--bg-card); color: var(--text-primary); border: 2px solid var(--border); border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;">
+                    Trauma
                 </button>
             </div>
 
@@ -403,6 +438,9 @@
                 <label class="print-label"><input type="checkbox" class="print-option" value="bilan"> <span>🧾 Bilan en Secourisme</span></label>
                 <label class="print-label"><input type="checkbox" class="print-option" value="traitement"> <span>🏥 Traitement de la Victime</span></label>
                 <label class="print-label"><input type="checkbox" class="print-option" value="urgences"> <span>🆘 Urgences Spécifiques</span></label>
+                <label class="print-label"><input type="checkbox" class="print-option" value="reanimation"> <span>💓 Réanimation</span></label>
+                <label class="print-label"><input type="checkbox" class="print-option" value="maladies"> <span>🩺 Maladies (urgences médicales)</span></label>
+                <label class="print-label"><input type="checkbox" class="print-option" value="trauma"> <span>🚑 Traumatologie</span></label>
             </div>
 
             <div class="print-divider"></div>
