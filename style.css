@@ -2336,3 +2336,450 @@ body.dyslexic-mode .flashcard-text {
         padding-bottom: 0; 
     }
 }
+/* =====================================================================
+   CHARTE "FICHE" — alignée sur les fiches PDF du cours
+   Poppins (titres) + Lato (texte), bleu nuit, pastilles rouges,
+   encadrés à barre latérale avec intitulé en petites capitales.
+   ===================================================================== */
+
+:root {
+    --fiche-navy: #1e293b;
+    --fiche-navy-soft: #334155;
+    --fiche-red: #dc2626;
+    --fiche-card: #f4f6fa;
+    --fiche-line: #e3e8ef;
+
+    --box-info: #2563eb;        --box-info-bg: #eaf1fd;
+    --box-warning: #ea580c;     --box-warning-bg: #fff3e8;
+    --box-danger: #dc2626;      --box-danger-bg: #fdecec;
+    --box-success: #15803d;     --box-success-bg: #e8f5ed;
+    --box-complement: #7c3aed;  --box-complement-bg: #f2ecfe;
+    --box-analogy: #b45309;     --box-analogy-bg: #fdf6e3;
+    --box-example: #0f766e;     --box-example-bg: #e7f6f4;
+
+    --font-title: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-text: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+[data-theme="dark"] {
+    --fiche-navy: #0b1220;
+    --fiche-navy-soft: #cbd5e1;
+    --fiche-red: #ef4444;
+    --fiche-card: #1e293b;
+    --fiche-line: #475569;
+
+    --box-info: #60a5fa;        --box-info-bg: rgba(37, 99, 235, 0.16);
+    --box-warning: #fb923c;     --box-warning-bg: rgba(234, 88, 12, 0.16);
+    --box-danger: #f87171;      --box-danger-bg: rgba(220, 38, 38, 0.18);
+    --box-success: #4ade80;     --box-success-bg: rgba(21, 128, 61, 0.2);
+    --box-complement: #a78bfa;  --box-complement-bg: rgba(124, 58, 237, 0.18);
+    --box-analogy: #fbbf24;     --box-analogy-bg: rgba(180, 83, 9, 0.18);
+    --box-example: #2dd4bf;     --box-example-bg: rgba(15, 118, 110, 0.2);
+}
+
+body {
+    font-family: var(--font-text);
+    font-size: var(--font-size-base, 16px);
+    background: var(--bg-secondary);
+}
+
+h1, h2, h3, .logo, .nav-section-title, .modal-content h2 {
+    font-family: var(--font-title);
+}
+
+/* ---------- En-tête & menu ---------- */
+.header {
+    background: var(--bg-card);
+    border-bottom: 3px solid var(--fiche-navy);
+    box-shadow: 0 1px 6px var(--shadow);
+}
+[data-theme="dark"] .header { border-bottom-color: var(--fiche-red); }
+
+.logo {
+    color: var(--text-primary);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.btn-icon:hover { background: var(--bg-secondary); }
+
+.sidebar { background: var(--bg-card); }
+
+.nav-section-title {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.nav-item {
+    font-family: var(--font-title);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-primary);
+    margin-top: 6px;
+}
+
+.nav-sub-item {
+    position: relative;
+    padding-left: 30px;
+}
+.nav-sub-item::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--fiche-red);
+    opacity: 0.45;
+    transform: translateY(-50%);
+}
+
+.nav-item.active,
+.nav-sub-item.active {
+    background: var(--fiche-card);
+    border-left: 4px solid var(--fiche-red);
+    color: var(--text-primary);
+}
+.nav-sub-item.active::before { opacity: 1; }
+
+.sidebar-tab {
+    background: var(--fiche-navy);
+    font-family: var(--font-title);
+    letter-spacing: 0.08em;
+}
+[data-theme="dark"] .sidebar-tab { background: var(--fiche-red); }
+
+/* ---------- Légende du code couleur ---------- */
+.fiche-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--fiche-line);
+    border-radius: 12px;
+}
+.fiche-legend-title {
+    font-family: var(--font-title);
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--text-primary);
+    margin-right: 4px;
+}
+.legend-pill {
+    font-family: var(--font-title);
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+.legend-pill.info       { color: var(--box-info);       background: var(--box-info-bg); }
+.legend-pill.warning    { color: var(--box-warning);    background: var(--box-warning-bg); }
+.legend-pill.danger     { color: var(--box-danger);     background: var(--box-danger-bg); }
+.legend-pill.success    { color: var(--box-success);    background: var(--box-success-bg); }
+.legend-pill.complement { color: var(--box-complement); background: var(--box-complement-bg); }
+
+/* ---------- Carte module ---------- */
+.content-card.fiche-module {
+    padding: 0 20px 20px;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid var(--fiche-line);
+    box-shadow: 0 2px 10px var(--shadow);
+    margin-bottom: 24px;
+}
+.fiche-hero {
+    background: var(--fiche-navy);
+    color: #fff;
+    padding: 22px 22px 20px;
+    margin: 0 -20px 18px;
+}
+.fiche-kicker {
+    font-family: var(--font-title);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #fca5a5;
+    margin-bottom: 6px;
+}
+.fiche-hero .section-title {
+    font-family: var(--font-title);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: #fff;
+    margin: 0;
+}
+.fiche-hero-meta {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+/* ---------- Sommaire ---------- */
+.fiche-toc {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 2px 20px;
+    padding: 12px 14px;
+    border: 1px solid var(--fiche-line);
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+.fiche-toc-item {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 4px 0;
+    font-size: 14px;
+    color: var(--text-primary);
+    text-decoration: none;
+    line-height: 1.35;
+}
+.fiche-toc-item:hover { color: var(--fiche-red); }
+.fiche-toc-num {
+    flex: 0 0 auto;
+    min-width: 14px;
+    font-family: var(--font-title);
+    font-weight: 700;
+    color: var(--fiche-red);
+}
+.fiche-toc-item.complement .fiche-toc-num { color: var(--box-complement); }
+
+/* ---------- Chapitres ---------- */
+.section-subtitle.fiche-chapter,
+.fiche-chapter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-title);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--text-primary);
+    border-left: none;
+    padding: 0 0 8px;
+    margin-top: 28px;
+    margin-bottom: 14px;
+    border-bottom: 3px solid var(--fiche-navy);
+    scroll-margin-top: 84px;
+}
+[data-theme="dark"] .fiche-chapter { border-bottom-color: var(--fiche-line); }
+.fiche-chapter-num {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 6px;
+    border-radius: 6px;
+    background: var(--fiche-red);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+}
+.fiche-chapter.complement .fiche-chapter-num { background: var(--box-complement); }
+
+.fiche-text,
+.content-text.fiche-text {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+.fiche-text strong,
+.fiche-list strong,
+.fiche-box strong,
+.fiche-step-text strong {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+/* Listes à puces façon fiche */
+.fiche-list,
+.content-list.fiche-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 8px 0 14px;
+}
+.fiche-list li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+.fiche-list li::before {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--text-primary);
+}
+
+/* ---------- Encadrés ---------- */
+.fiche-box {
+    --c: var(--box-info);
+    --bg: var(--box-info-bg);
+    background: var(--bg);
+    border-left: 4px solid var(--c);
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+    margin: 14px 0;
+}
+.fiche-box.warning    { --c: var(--box-warning);    --bg: var(--box-warning-bg); }
+.fiche-box.danger     { --c: var(--box-danger);     --bg: var(--box-danger-bg); }
+.fiche-box.success    { --c: var(--box-success);    --bg: var(--box-success-bg); }
+.fiche-box.complement { --c: var(--box-complement); --bg: var(--box-complement-bg); }
+.fiche-box.analogy    { --c: var(--box-analogy);    --bg: var(--box-analogy-bg); }
+.fiche-box.example    { --c: var(--box-example);    --bg: var(--box-example-bg); }
+
+.fiche-box-label {
+    font-family: var(--font-title);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--c);
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+.fiche-box p {
+    margin: 0 0 6px;
+    line-height: 1.65;
+}
+.fiche-box p:last-child { margin-bottom: 0; }
+.fiche-box .fiche-list { margin: 6px 0 0; }
+.fiche-box .fiche-list li:last-child { margin-bottom: 0; }
+.fiche-box .fiche-list li::before { background: var(--c); }
+
+/* ---------- Étapes numérotées ---------- */
+.fiche-steps-block { margin: 16px 0; }
+.fiche-steps-title {
+    font-family: var(--font-title);
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+.fiche-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 8px;
+}
+.fiche-step {
+    background: var(--fiche-card);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+.fiche-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--fiche-navy);
+    color: #fff;
+    font-family: var(--font-title);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+[data-theme="dark"] .fiche-step-num { background: var(--fiche-red); }
+
+/* ---------- Accordéon "Approfondir" ---------- */
+.fiche-module .accordion-toggle {
+    font-family: var(--font-title);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: transparent;
+    border: 1px dashed var(--fiche-line);
+    border-radius: 10px;
+    margin: 4px 0 12px;
+}
+.fiche-module .accordion-toggle span:first-child::before { content: '📖  '; }
+.fiche-module .accordion-content {
+    background: var(--fiche-card);
+    border: none;
+    border-radius: 10px;
+    margin-top: -8px;
+    margin-bottom: 14px;
+}
+.fiche-module .accordion-content .fiche-list li::before { background: var(--text-secondary); }
+
+/* Images & cycle dans une fiche */
+.fiche-module .image-container,
+.fiche-module .cycle-container { margin-top: 12px; margin-bottom: 16px; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 520px) {
+    .content-card.fiche-module { padding: 0 14px 16px; }
+    .fiche-hero { padding: 18px 16px; margin: 0 -14px 16px; }
+    .fiche-hero .section-title { font-size: 23px; }
+    .fiche-chapter { font-size: 18px; }
+    .fiche-steps { grid-template-columns: 1fr 1fr; }
+    .fiche-legend { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    .fiche-legend::-webkit-scrollbar { display: none; }
+}
+@media (max-width: 360px) {
+    .fiche-steps { grid-template-columns: 1fr; }
+}
+
+/* Mode dyslexie : garder la police adaptée */
+body.dyslexic-mode,
+body.dyslexic-mode h1,
+body.dyslexic-mode h2,
+body.dyslexic-mode .fiche-box-label { font-family: 'OpenDyslexic', sans-serif; }
+
+/* Listes numérotées (1️⃣ 2️⃣ … dans les données) → pastilles façon fiche */
+.fiche-olist {
+    list-style: none;
+    counter-reset: fiche;
+    padding-left: 0;
+    margin: 8px 0 14px;
+}
+.fiche-olist li {
+    counter-increment: fiche;
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+.fiche-olist li::before {
+    content: counter(fiche);
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--fiche-navy);
+    color: #fff;
+    font-family: var(--font-title);
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fiche-box .fiche-olist li::before { background: var(--c); }
+.fiche-box .fiche-olist { margin: 6px 0 0; }
+[data-theme="dark"] .fiche-olist li::before { background: var(--fiche-red); }
+[data-theme="dark"] .fiche-box .fiche-olist li::before { background: var(--c); color: #0f172a; }
+
+/* Boutons flottants aux couleurs de la charte */
+.scroll-top { background: var(--fiche-navy); }
+[data-theme="dark"] .scroll-top { background: var(--fiche-red); }

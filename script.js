@@ -230,6 +230,178 @@
         }
 
 
+        // ============================================================
+        // RENDU "FICHE" — reprend la charte des fiches PDF du cours
+        // (bandeau bleu nuit, sommaire numéroté, chapitres à pastille rouge,
+        //  encadrés à barre latérale avec intitulé en petites capitales)
+        // ============================================================
+
+        const EMOJI_PREFIX = /^(?:\p{Extended_Pictographic}|\p{Regional_Indicator}|\uFE0F|\u200D)+\s*/u;
+        const COMPLEMENT_PREFIX = /^➕\s*Complément\s*:?\s*/i;
+
+        function stripEmoji(text) {
+            return (text || '').replace(EMOJI_PREFIX, '').trim();
+        }
+
+        // Partie à laquelle appartient un module (ex. "trauma-rachis" → "Traumatologie")
+        function getModuleKicker(sectionKey) {
+            const parentKey = sectionKey.split('-')[0];
+            const parent = content[parentKey];
+            return parent ? `PSE · ${stripEmoji(parent.title)}` : 'PSE';
+        }
+
+        const KEYCAP_PREFIX = /^\s*\d\uFE0F?\u20E3\s*/u;
+
+        function renderList(items, cls = 'fiche-list') {
+            if (!items || !items.length) return '';
+            // Liste entièrement numérotée en emoji (1️⃣ 2️⃣…) → liste numérotée façon fiche
+            if (items.length > 1 && items.every(item => KEYCAP_PREFIX.test(item))) {
+                return `<ol class="fiche-olist">${items.map(item => `<li>${item.replace(KEYCAP_PREFIX, '')}</li>`).join('')}</ol>`;
+            }
+            return `<ul class="${cls}">${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
+        }
+
+        function renderColorLegend() {
+            return `
+                <div class="fiche-legend">
+                    <span class="fiche-legend-title">Code couleur</span>
+                    <span class="legend-pill info">Définition / Protocole</span>
+                    <span class="legend-pill warning">Je suspecte / Piège</span>
+                    <span class="legend-pill danger">Danger / Interdit</span>
+                    <span class="legend-pill success">À retenir / Chiffre clé</span>
+                    <span class="legend-pill complement">Complément hors cours</span>
+                </div>`;
+        }
+
+        // Cartes d'étapes numérotées (séquences, mnémotechniques)
+        function renderSteps(title, intro, items) {
+            if (!items || !items.length) return '';
+            const cleaned = items.map(item => item.replace(/^\s*(?:\d+\s*[\.\)]|\d\uFE0F?\u20E3|[①-⑳])\s*/u, ''));
+            return `
+                <div class="fiche-steps-block">
+                    ${title ? `<div class="fiche-steps-title">${title}</div>` : ''}
+                    ${intro ? `<p class="fiche-text">${intro}</p>` : ''}
+                    <div class="fiche-steps">
+                        ${cleaned.map((item, i) => `
+                            <div class="fiche-step">
+                                <span class="fiche-step-num">${i + 1}</span>
+                                <div class="fiche-step-text">${item}</div>
+                            </div>`).join('')}
+                    </div>
+                </div>`;
+        }
+
+        function renderBox(kind, label, text, list) {
+            return `
+                <div class="fiche-box ${kind}">
+                    ${label ? `<div class="fiche-box-label">${label}</div>` : ''}
+                    ${text ? `<p>${text}</p>` : ''}
+                    ${renderList(list)}
+                </div>`;
+        }
+
+        // Éléments communs ajoutés sous une section (mnémo, analogie, exemple, détails)
+        function renderExtras(sub) {
+            let html = '';
+            if (sub.mnemonic) html += renderSteps(sub.mnemonic.title, '', sub.mnemonic.items);
+            if (sub.analogy) html += renderBox('analogy', 'Analogie', sub.analogy);
+            if (sub.example) html += renderBox('example', 'Exemple concret', sub.example);
+            if (sub.details) {
+                html += `
+                    <div class="accordion-toggle" onclick="toggleAccordion(this)">
+                        <span>Approfondir</span>
+                        <span class="accordion-arrow">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>${sub.details}</p>
+                        ${renderList(sub.details_list)}
+                    </div>`;
+            }
+            return html;
+        }
+
+        function renderModule(sectionKey, section) {
+            const subs = section.sections || [];
+            const isComplement = sub => COMPLEMENT_PREFIX.test(sub.subtitle || '');
+            const isChapter = sub => !sub.type && !isComplement(sub) && sub.subtitle;
+
+            // Numérotation des chapitres (sections sans encadré) pour le sommaire
+            let chapterCount = 0;
+            const toc = [];
+            const chapterIds = subs.map((sub, i) => {
+                if (!isChapter(sub)) return null;
+                chapterCount++;
+                const id = `${sectionKey}--${i}`;
+                toc.push({ id, num: chapterCount, label: sub.subtitle });
+                return { id, num: chapterCount };
+            });
+            const firstComplement = subs.findIndex(isComplement);
+            if (firstComplement !== -1) toc.push({ id: `${sectionKey}--complements`, num: '+', label: 'Compléments', complement: true });
+
+            let html = `<article class="content-card section-content fiche-module" id="section-${sectionKey}" data-section="${sectionKey}">`;
+
+            // Bandeau
+            html += `
+                <header class="fiche-hero">
+                    <div class="fiche-kicker">${getModuleKicker(sectionKey)}</div>
+                    <h1 class="section-title">${stripEmoji(section.title)}</h1>
+                    ${chapterCount ? `<div class="fiche-hero-meta">${chapterCount} chapitre${chapterCount > 1 ? 's' : ''} · ${subs.length} fiches</div>` : ''}
+                </header>`;
+
+            // Sommaire (à partir de 3 entrées)
+            if (toc.length >= 3) {
+                html += `<nav class="fiche-toc" aria-label="Sommaire">
+                    ${toc.map(t => `
+                        <a class="fiche-toc-item${t.complement ? ' complement' : ''}" href="#${t.id}" onclick="return scrollToAnchor('${t.id}')">
+                            <span class="fiche-toc-num">${t.num}</span>${t.label}
+                        </a>`).join('')}
+                </nav>`;
+            }
+
+            subs.forEach((sub, i) => {
+                const chapter = chapterIds[i];
+
+                if (i === firstComplement) {
+                    html += `<h2 class="fiche-chapter complement" id="${sectionKey}--complements"><span class="fiche-chapter-num">+</span>Compléments</h2>`;
+                }
+
+                if (sub.cycle) html += generateCycleHTML(sub.cycle);
+
+                if (chapter) {
+                    html += `<h2 class="section-subtitle fiche-chapter" id="${chapter.id}"><span class="fiche-chapter-num">${chapter.num}</span>${sub.subtitle}</h2>`;
+                    if (sub.image) html += generateImageHTML(sub.image);
+                    if (sub.text) html += `<p class="content-text fiche-text">${sub.text}</p>`;
+                    html += renderList(sub.list, 'content-list fiche-list');
+                    html += renderList(sub.examples, 'content-list fiche-list');
+                } else if (isComplement(sub)) {
+                    if (sub.image) html += generateImageHTML(sub.image);
+                    html += renderBox('complement', (sub.subtitle || '').replace(COMPLEMENT_PREFIX, ''), sub.text, sub.list);
+                } else if (sub.type === 'mnemonic') {
+                    if (sub.image) html += generateImageHTML(sub.image);
+                    html += renderSteps(sub.subtitle, sub.text, sub.list);
+                } else if (sub.type) {
+                    if (sub.image) html += generateImageHTML(sub.image);
+                    html += renderBox(sub.type, sub.subtitle, sub.text, sub.list);
+                } else {
+                    // Section sans titre ni type
+                    if (sub.image) html += generateImageHTML(sub.image);
+                    if (sub.text) html += `<p class="content-text fiche-text">${sub.text}</p>`;
+                    html += renderList(sub.list, 'content-list fiche-list');
+                }
+
+                html += renderExtras(sub);
+            });
+
+            html += '</article>';
+            return html;
+        }
+
+        function scrollToAnchor(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            return false;
+        }
+
         // Charger toutes les sections à la fois
         function loadAllSections() {
             if (!content || Object.keys(content).length === 0) {
@@ -239,70 +411,12 @@
 
             let html = '';
             
+            // Légende du code couleur (une seule fois, en tête)
+            html += renderColorLegend();
+
             // Parcourir toutes les sections
             Object.keys(content).forEach(sectionKey => {
-                const section = content[sectionKey];
-                
-                html += `<div class="content-card section-content" id="section-${sectionKey}" data-section="${sectionKey}">`;
-                html += `<h1 class="section-title">${section.title}</h1>`;
-
-                if (section.sections && section.sections.length > 0) {
-                    html += section.sections.map(subsection => `
-                        <h2 class="section-subtitle">${subsection.subtitle || ''}</h2>
-                        ${subsection.cycle ? generateCycleHTML(subsection.cycle) : ''}
-                        ${subsection.image ? generateImageHTML(subsection.image) : ''}
-                        ${subsection.type === 'mnemonic' ? `
-                            <div class="info-box mnemonic">
-                                <div class="info-box-title">🔑 ${subsection.subtitle}</div>
-                                ${subsection.text ? `<p>${subsection.text}</p>` : ''}
-                                ${subsection.list ? `<ul>${subsection.list.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
-                            </div>
-                        ` : subsection.type ? `
-                            <div class="info-box ${subsection.type}">
-                                <div class="info-box-title">
-                                    ${subsection.type === 'warning' ? '⚠️' : subsection.type === 'danger' ? '🚨' : '✅'}
-                                    ${subsection.subtitle || ''}
-                                </div>
-                                ${subsection.text ? `<p>${subsection.text}</p>` : ''}
-                                ${subsection.list ? `<ul>${subsection.list.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
-                            </div>
-                        ` : `
-                            ${subsection.text ? `<p class="content-text">${subsection.text}</p>` : ''}
-                            ${subsection.list ? `<ul class="content-list">${subsection.list.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
-                            ${subsection.examples ? `<ul class="content-list">${subsection.examples.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
-                        `}
-                        ${subsection.mnemonic ? `
-                            <div class="info-box mnemonic">
-                                <div class="info-box-title">🔑 ${subsection.mnemonic.title}</div>
-                                <ul>${subsection.mnemonic.items.map(item => `<li>${item}</li>`).join('')}</ul>
-                            </div>
-                        ` : ''}
-                        ${subsection.analogy ? `
-                            <div class="analogy-box">
-                                <div class="analogy-title">💡 Analogie</div>
-                                <p>${subsection.analogy}</p>
-                            </div>
-                        ` : ''}
-                        ${subsection.example ? `
-                            <div class="example-box">
-                                <div class="example-title">📌 Exemple concret</div>
-                                <p>${subsection.example}</p>
-                            </div>
-                        ` : ''}
-                        ${subsection.details ? `
-                            <div class="accordion-toggle" onclick="toggleAccordion(this)">
-                                <span>📖 Voir l'explication complète</span>
-                                <span class="accordion-arrow">▼</span>
-                            </div>
-                            <div class="accordion-content">
-                                <p>${subsection.details}</p>
-                                ${subsection.details_list ? `<ul class="content-list">${subsection.details_list.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
-                            </div>
-                        ` : ''}
-                    `).join('');
-                }
-
-                html += '</div>';
+                html += renderModule(sectionKey, content[sectionKey]);
             });
 
             document.getElementById('contentArea').innerHTML = html;
