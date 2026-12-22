@@ -1134,7 +1134,13 @@
           "Réévaluer toutes les 2-3 minutes",
           "Préparer un BAVU en cas de dégradation de la respiration"
         ],
-        "details": "Si traumatisme vertébral suspecté : ne PAS mettre en PLS. Maintenir la tête en position neutre, libérer les voies aériennes par subluxation mandibulaire uniquement. Attendre les renforts avec matelas immobilisateur ou minerve."
+        "details": "Si traumatisme vertébral suspecté : ne PAS mettre en PLS. Maintenir la tête en position neutre, libérer les voies aériennes par subluxation mandibulaire uniquement. Attendre les renforts avec matelas immobilisateur ou minerve.",
+        "image": {
+          "src": "images/schemas/pls.webp",
+          "alt": "Victime installée en position latérale de sécurité",
+          "caption": "La position latérale de sécurité (PLS)",
+          "credit": "Wikimedia Commons · Rama · CC BY-SA 3.0 FR"
+        }
       }
     ]
   },
@@ -1782,7 +1788,13 @@
           "<strong>S – Speech</strong> : faire répéter une phrase simple. Alerte : mots indistincts, cherche ses mots, discours incohérent (aphasie)",
           "<strong>T – Time</strong> : « Time is brain ». Agir immédiatement, appeler le 15/112 et <strong>noter l'heure de début</strong> des symptômes"
         ],
-        "details": "Personne non coopérante : le secouriste lève lui-même les deux bras et les relâche. Si un bras retombe plus lourdement ou différemment, le signe est positif. L'heure de début est vitale car certains traitements (thrombolyse, qui dissout le caillot) ne sont possibles que dans une fenêtre de quelques heures."
+        "details": "Personne non coopérante : le secouriste lève lui-même les deux bras et les relâche. Si un bras retombe plus lourdement ou différemment, le signe est positif. L'heure de début est vitale car certains traitements (thrombolyse, qui dissout le caillot) ne sont possibles que dans une fenêtre de quelques heures.",
+        "image": {
+          "src": "images/schemas/avc-visage.webp",
+          "alt": "Visage avec affaissement d’un côté de la bouche",
+          "caption": "F comme Face : affaissement d’un côté du visage, la bouche tombe d’un côté",
+          "credit": "Wikimedia Commons · CC0"
+        }
       },
       {
         "subtitle": "Un seul signe suffit",
@@ -2162,7 +2174,13 @@
           "💓 Tachycardie (attention : c'est aussi un effet de la Ventoline®)"
         ],
         "example": "Exposition à des poils de chat : sifflements, parle par mots, SpO₂ 90 %. Bronchodilatateur + O₂, éloigner l'allergène, médicaliser.",
-        "analogy": "Des tuyaux serrés et collants (mucus) : l'air peine à passer."
+        "analogy": "Des tuyaux serrés et collants (mucus) : l'air peine à passer.",
+        "image": {
+          "src": "images/schemas/asthme-bronches.webp",
+          "alt": "Bronche normale et bronche asthmatique en coupe",
+          "caption": "À gauche une bronche normale, à droite une bronche en crise d’asthme : muscle contracté, paroi gonflée, mucus, passage de l’air réduit",
+          "credit": "Wikimedia Commons · CC0"
+        }
       },
       {
         "subtitle": "Conduite à tenir : asthme",
@@ -2225,7 +2243,13 @@
           "💔 Inconscience : RCP"
         ],
         "example": "Un morceau de viande coincé : manœuvres de Heimlich jusqu'à expulsion.",
-        "analogy": "Une paille bouchée : tant que le bouchon n'est pas expulsé, rien ne passe."
+        "analogy": "Une paille bouchée : tant que le bouchon n'est pas expulsé, rien ne passe.",
+        "image": {
+          "src": "images/schemas/heimlich.webp",
+          "alt": "Secouriste réalisant la manœuvre de Heimlich",
+          "caption": "La manœuvre de Heimlich (compressions abdominales) chez l’adulte conscient",
+          "credit": "Wikimedia Commons · Evolution and evolvability · CC BY-SA 4.0"
+        }
       },
       {
         "subtitle": "Œdème aigu du poumon (OAP)",
@@ -2462,7 +2486,13 @@
           ]
         },
         "analogy": "Accident sur l'autoroute : la charge répandue (plaque rompue) attire les « secours » (plaquettes), mais leur intervention crée un embouteillage (thrombus) qui bloque tout.",
-        "example": "Une artère bouchée à 80-90 % : plaque volumineuse, risque imminent de rupture et de thrombose."
+        "example": "Une artère bouchée à 80-90 % : plaque volumineuse, risque imminent de rupture et de thrombose.",
+        "image": {
+          "src": "images/schemas/infarctus.webp",
+          "alt": "Cœur avec une zone d’infarctus et une artère coronaire bouchée par une plaque",
+          "caption": "Infarctus : une artère coronaire se bouche (plaque + caillot) et la zone du muscle cardiaque qu’elle irrigue manque d’oxygène",
+          "credit": "Wikimedia Commons · Tomáš Kebert & umimeto.org · CC BY-SA 4.0"
+        }
       },
       {
         "subtitle": "Reconnaître un infarctus (SCA)",
@@ -4167,7 +4197,13 @@
       },
       {
         "subtitle": "Points de compression (dernier recours)",
-        "text": "4 points où l'on peut appuyer sur l'artère pour réduire le flux en aval : <strong>carotidien</strong> (cou), <strong>sous-clavier</strong> (sous la clavicule), <strong>huméral</strong> (bras, pour l'avant-bras) et <strong>fémoral</strong> (aine, pour la jambe)."
+        "text": "4 points où l'on peut appuyer sur l'artère pour réduire le flux en aval : <strong>carotidien</strong> (cou), <strong>sous-clavier</strong> (sous la clavicule), <strong>huméral</strong> (bras, pour l'avant-bras) et <strong>fémoral</strong> (aine, pour la jambe).",
+        "image": {
+          "src": "images/schemas/points-compression.webp",
+          "alt": "Points de compression carotidien, huméral et fémoral",
+          "caption": "Les points de compression : carotidien (cou), huméral (bras), fémoral (aine), en dernier recours",
+          "credit": "Wikimedia Commons · Christophe Dang Ngoc Chan · CC BY-SA 3.0"
+        }
       },
       {
         "subtitle": "Cas particulier : amputation d'un doigt",
@@ -4783,7 +4819,13 @@
           "🧵 Les <strong>fibres protéiques</strong> lui donnent sa souplesse",
           "💪 L'association des deux donne un os solide"
         ],
-        "details": "Avec l'âge, la production de protéines diminue et l'os garde moins de calcium : il devient plus rigide, donc plus cassant. Les os des jeunes sont plus souples."
+        "details": "Avec l'âge, la production de protéines diminue et l'os garde moins de calcium : il devient plus rigide, donc plus cassant. Les os des jeunes sont plus souples.",
+        "image": {
+          "src": "images/schemas/squelette.webp",
+          "alt": "Squelette humain de face avec le nom des os principaux",
+          "caption": "Le squelette humain et ses principaux os (touchez l’image pour l’agrandir)",
+          "credit": "Wikimedia Commons · LadyofHats (Mariana Ruiz Villarreal) · domaine public"
+        }
       },
       {
         "subtitle": "Muscles, tendons et articulations",
@@ -4967,7 +5009,13 @@
           "<strong>L</strong>ombaires : le bas du dos (L1 à L5)",
           "<strong>S</strong>acrum + coccyx"
         ],
-        "details": "Vue de profil, la colonne dessine des courbures en S : creusée au cou (lordose cervicale), bombée au dos, creusée aux lombaires (lordose lombaire), puis la courbure du sacrum.<br><strong>Disques intervertébraux</strong> : disques de cartilage entre les vertèbres, avec un centre gélatineux (le noyau). Ils servent d'amortisseurs, donnent de la souplesse et permettent la flexion. Une forte pression peut provoquer une protrusion ou une hernie : le noyau sort et comprime un nerf, ce qui est très douloureux.<br><strong>Canal rachidien</strong> : chaque vertèbre a un trou au centre. Empilés, ces trous forment un long tube dans lequel passe la moelle épinière. Les nerfs en sortent à chaque étage."
+        "details": "Vue de profil, la colonne dessine des courbures en S : creusée au cou (lordose cervicale), bombée au dos, creusée aux lombaires (lordose lombaire), puis la courbure du sacrum.<br><strong>Disques intervertébraux</strong> : disques de cartilage entre les vertèbres, avec un centre gélatineux (le noyau). Ils servent d'amortisseurs, donnent de la souplesse et permettent la flexion. Une forte pression peut provoquer une protrusion ou une hernie : le noyau sort et comprime un nerf, ce qui est très douloureux.<br><strong>Canal rachidien</strong> : chaque vertèbre a un trou au centre. Empilés, ces trous forment un long tube dans lequel passe la moelle épinière. Les nerfs en sortent à chaque étage.",
+        "image": {
+          "src": "images/schemas/colonne-vertebrale.webp",
+          "alt": "Colonne vertébrale de profil avec les régions cervicale, thoracique, lombaire et pelvienne",
+          "caption": "La colonne vertébrale et ses régions : cervicale, thoracique, lombaire, sacrée (pelvienne)",
+          "credit": "Wikimedia Commons · LadyofHats, Jmarchn · domaine public"
+        }
       },
       {
         "subtitle": "Moyen mnémotechnique",
@@ -5153,7 +5201,13 @@
           "1️⃣ <strong>Épiderme</strong> : couche la plus externe. Ses cellules se divisent, migrent vers la surface et y meurent : aplaties, elles forment une couche protectrice renouvelée en permanence. Son épaisseur varie selon les pressions et frottements",
           "2️⃣ <strong>Derme</strong> : tissu conjonctif riche en vaisseaux, terminaisons nerveuses, glandes sudoripares (sueur) et sébacées (sébum). Il contient des cellules de défense et de réparation. Très vascularisé : une lésion perturbe la perfusion locale",
           "3️⃣ <strong>Hypoderme</strong> : tissu sous-cutané riche en graisse. Il absorbe l'énergie d'un choc, protège les organes en dessous et conserve la chaleur"
-        ]
+        ],
+        "image": {
+          "src": "images/schemas/peau-couches.webp",
+          "alt": "Coupe de la peau : épiderme, derme et hypoderme",
+          "caption": "Les 3 couches de la peau : épiderme, derme, hypoderme (tissu sous-cutané)",
+          "credit": "Wikimedia Commons · Madhero88 · CC BY-SA 3.0"
+        }
       },
       {
         "subtitle": "Lésions des tissus mous",
@@ -5239,7 +5293,13 @@
           "<strong>2e degré (superficielle ou profonde)</strong> : épiderme + derme. Peau rouge + cloques (phlyctènes) intactes ou rompues, douleurs intenses, TRC présent. Risque d'état de choc (pertes de liquide)",
           "<strong>3e degré (pleine épaisseur)</strong> : les 3 couches, vaisseaux, nerfs, graisse, parfois plus. Peau carbonisée et rigide, douleur intense par endroits et insensible ailleurs, TRC absent. Nombreuses complications"
         ],
-        "details": "➕ Complément : l'<strong>escarre</strong> est le tissu brûlé devenu dur, sec et rigide (3e degré). Comme il ne s'étire plus, une escarre qui fait le tour d'un membre ou du thorax agit comme un garrot."
+        "details": "➕ Complément : l'<strong>escarre</strong> est le tissu brûlé devenu dur, sec et rigide (3e degré). Comme il ne s'étire plus, une escarre qui fait le tour d'un membre ou du thorax agit comme un garrot.",
+        "image": {
+          "src": "images/schemas/brulures-degres.webp",
+          "alt": "Schéma des brûlures du 1er, 2e et 3e degré selon la profondeur dans la peau",
+          "caption": "Brûlures du 1er, 2e et 3e degré : plus le degré est élevé, plus la brûlure atteint les couches profondes",
+          "credit": "Wikimedia Commons · Skimel (traduction) · CC BY-SA 4.0"
+        }
       },
       {
         "subtitle": "Surface : la règle des 9",
@@ -5787,7 +5847,13 @@
           "<strong>עכן גדול</strong>, ~75 cm : désertique, se déplace latéralement. Œdème, douleur, hémorragies sous-cutanées puis nécrose. Probablement non mortel",
           "<strong>שפיפון הנגב</strong>, ~90 cm : brun clair, Néguev et Arava. Probablement non mortel",
           "<strong>עכן קטן</strong>, ~45 cm : le plus petit serpent venimeux d'Israël. Œdème local, douleur intense, parfois nécrose. Non mortel"
-        ]
+        ],
+        "image": {
+          "src": "images/schemas/vipere-palestine.webp",
+          "alt": "Photo d’une vipère de Palestine enroulée sur le sol",
+          "caption": "La vipère de Palestine (צפע מצוי), le serpent venimeux le plus fréquent en Israël",
+          "credit": "Wikimedia Commons · Zuhair Amr · CC BY 3.0"
+        }
       },
       {
         "subtitle": "Scorpions",

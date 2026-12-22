@@ -580,6 +580,7 @@
                 <div class="image-container" onclick="openLightbox('${imageData.src}')">
                     <img src="${imageData.src}" alt="${imageData.alt}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=image-placeholder>📸 Image : ${imageData.alt}<br><small class=upload-hint>Placez votre image dans images/schemas/</small></div>'">
                     <p class="image-caption">${imageData.caption}</p>
+                    ${imageData.credit ? `<p class="image-credit">${imageData.credit}</p>` : ''}
                 </div>
             `;
         }

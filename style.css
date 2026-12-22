@@ -2819,3 +2819,20 @@ body.dyslexic-mode .fiche-box-label { font-family: 'OpenDyslexic', sans-serif; }
 
 /* Menu latéral : pastille de lecture alignée à droite, plus collée au texte */
 .nav-sub-item { display: flex; align-items: center; gap: 8px; }
+
+/* Images dans les fiches : hauteur limitée (touchez pour agrandir) + crédit */
+.fiche-module .image-container img {
+    display: block;
+    max-width: 100%;
+    max-height: 520px;
+    width: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+.image-credit {
+    margin-top: 2px;
+    font-size: 11px;
+    color: var(--text-secondary);
+    text-align: center;
+    opacity: 0.8;
+}
