@@ -1774,8 +1774,11 @@ function shuffle() {
                     }
                 });
             }, {
-                threshold: 0.1,
-                rootMargin: '0px 0px -100px 0px'
+                // threshold 0 : un module apparaît dès qu'il entre à l'écran.
+                // (Avec 0.1, un module plus haut que ~10 écrans n'atteignait jamais
+                //  10 % visible et restait invisible.)
+                threshold: 0,
+                rootMargin: '0px 0px -60px 0px'
             });
             
             document.querySelectorAll('.section-content').forEach(section => {
