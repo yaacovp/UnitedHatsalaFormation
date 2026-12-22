@@ -840,15 +840,34 @@
         // Swipe pour ouvrir/fermer le menu
         let touchStartX = 0;
         let touchEndX = 0;
+        let touchStartY = 0;
+        let touchEndY = 0;
+        let swipeIgnored = false;
+
+        // Un geste qui démarre dans une zone défilable horizontalement (légende,
+        // tableaux, onglets, images…) appartient à cette zone : pas de navigation.
+        function startsInHorizontalScroller(target) {
+            if (!(target instanceof Element)) return false;
+            if (target.closest('.fiche-legend, .cycle-container, .image-container, .lightbox, input, textarea, select, .modal.active')) return true;
+            for (let el = target; el && el !== document.body; el = el.parentElement) {
+                const ox = getComputedStyle(el).overflowX;
+                if ((ox === 'auto' || ox === 'scroll') && el.scrollWidth > el.clientWidth + 1) return true;
+            }
+            return false;
+        }
 
         document.addEventListener('touchstart', e => {
             touchStartX = e.changedTouches[0].screenX;
-        });
+            touchStartY = e.changedTouches[0].screenY;
+            swipeIgnored = startsInHorizontalScroller(e.target);
+        }, { passive: true });
 
         document.addEventListener('touchend', e => {
             touchEndX = e.changedTouches[0].screenX;
+            touchEndY = e.changedTouches[0].screenY;
+            if (swipeIgnored) return;
             handleSwipe();
-        });
+        }, { passive: true });
 
         function getSectionOrder() {
             return Array.from(document.querySelectorAll('[data-section]')).map(el => el.dataset.section);
@@ -861,6 +880,9 @@
 
             const sidebar = document.getElementById('sidebar');
             const swipeDist = touchEndX - touchStartX;
+            const swipeDistY = touchEndY - touchStartY;
+            // Geste nettement horizontal uniquement (sinon c'est un défilement vertical)
+            if (Math.abs(swipeDist) < 2 * Math.abs(swipeDistY)) return;
 
             // Swipe depuis le bord gauche → ouvrir le menu
             if (touchStartX < 30 && swipeDist > 50) {
@@ -878,8 +900,8 @@
                 return;
             }
 
-            // Navigation entre sections (menu fermé, swipe ≥80px, pas depuis le bord gauche)
-            if (touchStartX >= 30 && Math.abs(swipeDist) >= 80) {
+            // Navigation entre sections (menu fermé, swipe ≥120px, pas depuis le bord gauche)
+            if (touchStartX >= 30 && Math.abs(swipeDist) >= 120) {
                 const sectionOrder = getSectionOrder();
                 const idx = sectionOrder.indexOf(currentSection);
                 if (swipeDist < 0 && idx < sectionOrder.length - 1) {

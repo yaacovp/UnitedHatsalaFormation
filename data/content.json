@@ -1134,13 +1134,7 @@
           "Réévaluer toutes les 2-3 minutes",
           "Préparer un BAVU en cas de dégradation de la respiration"
         ],
-        "details": "Si traumatisme vertébral suspecté : ne PAS mettre en PLS. Maintenir la tête en position neutre, libérer les voies aériennes par subluxation mandibulaire uniquement. Attendre les renforts avec matelas immobilisateur ou minerve.",
-        "image": {
-          "src": "images/schemas/pls.webp",
-          "alt": "Victime installée en position latérale de sécurité",
-          "caption": "La position latérale de sécurité (PLS)",
-          "credit": "Wikimedia Commons · Rama · CC BY-SA 3.0 FR"
-        }
+        "details": "Si traumatisme vertébral suspecté : ne PAS mettre en PLS. Maintenir la tête en position neutre, libérer les voies aériennes par subluxation mandibulaire uniquement. Attendre les renforts avec matelas immobilisateur ou minerve."
       }
     ]
   },
