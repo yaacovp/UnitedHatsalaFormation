@@ -2783,3 +2783,39 @@ body.dyslexic-mode .fiche-box-label { font-family: 'OpenDyslexic', sans-serif; }
 /* Boutons flottants aux couleurs de la charte */
 .scroll-top { background: var(--fiche-navy); }
 [data-theme="dark"] .scroll-top { background: var(--fiche-red); }
+
+/* =====================================================================
+   CORRECTIFS RESPONSIVE TÉLÉPHONE
+   ===================================================================== */
+
+/* Barre du bas : les 5 onglets tiennent même sur 320 px */
+.bottom-nav { padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); }
+.bottom-nav-item {
+    min-width: 0;
+    padding: 6px 2px;
+    gap: 2px;
+}
+.bottom-nav-item span:not(.bottom-nav-icon) {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.bottom-nav-item.active { color: var(--fiche-red); font-weight: 700; }
+@media (max-width: 360px) {
+    .bottom-nav-icon { font-size: 21px; }
+    .bottom-nav-item { font-size: 10px; }
+}
+
+/* Languette "MENU" : masquée sur téléphone (elle recouvrait le texte ;
+   le menu reste accessible via ☰ et l'onglet "Sections") */
+@media (max-width: 767px) {
+    .sidebar-tab { display: none; }
+}
+
+/* Cartes d'étapes : ne débordent plus (mots longs) */
+.fiche-step { min-width: 0; overflow-wrap: anywhere; }
+.fiche-box, .fiche-text, .fiche-list li, .fiche-olist li { overflow-wrap: break-word; }
+
+/* Menu latéral : pastille de lecture alignée à droite, plus collée au texte */
+.nav-sub-item { display: flex; align-items: center; gap: 8px; }
