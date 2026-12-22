@@ -361,7 +361,7 @@
       "id": "card_052",
       "section": "maladies-neuro",
       "question": "Quelles sont les proportions des deux types d'AVC ?",
-      "answer": "Ischémique (artère bouchée) : environ <strong>80-85%</strong>. Hémorragique (artère rompue) : environ <strong>15-20%</strong>, souvent plus grave.",
+      "answer": "Ischémique (artère bouchée) : environ <strong>85%</strong>. Hémorragique (artère rompue) : environ <strong>15%</strong>, souvent plus grave.",
       "difficulty": 0
     },
     {
@@ -1250,7 +1250,7 @@
       "id": "card_179",
       "section": "trauma-abdomen",
       "question": "Combien de sang l'abdomen peut-il contenir sans signe extérieur ?",
-      "answer": "Environ <strong>1,5 L</strong> (valeur à vérifier avec le formateur).",
+      "answer": "Environ <strong>1,5 L</strong>.",
       "difficulty": 0
     },
     {
@@ -1629,6 +1629,20 @@
       "section": "trauma-animaux",
       "question": "Raie : retire-t-on l'aiguillon fiché ?",
       "answer": "<strong>Non</strong> : sa structure dentelée peut provoquer des déchirures et des lésions vasculaires et nerveuses au retrait.",
+      "difficulty": 0
+    },
+    {
+      "id": "card_234",
+      "section": "maladies-cardio",
+      "question": "Que signifie OPQRST (caractériser une douleur) ?",
+      "answer": "<div style='text-align: left;'><strong>O</strong> : Origine<br><strong>P</strong> : Provoquée par<br><strong>Q</strong> : Qualification<br><strong>R</strong> : Région (et irradiations)<br><strong>S</strong> : Sévérité (0 à 10)<br><strong>T</strong> : Temps</div>",
+      "difficulty": 0
+    },
+    {
+      "id": "card_235",
+      "section": "maladies",
+      "question": "Quel ordre de bilan pour les maladies, la réanimation et le trauma ?",
+      "answer": "<div style='text-align: left;'>🩺 Maladies : <strong>ABCDE</strong><br>💓 Réanimation : <strong>C-A-B</strong><br>🚑 Trauma : <strong>XABCDE</strong></div>",
       "difficulty": 0
     }
   ]

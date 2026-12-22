@@ -987,7 +987,7 @@
         "type": "warning",
         "text": "⚠️ Mesurer le taux de sucre dans le sang : une hypoglycémie peut mimer un AVC et causer une perte de conscience.",
         "list": [
-          "Valeur normale : 0,7 à 1,1 g/L (70-110 mg/dL)",
+          "Valeur normale à jeun : 0,7 à 1 g/L (70-100 mg/dL)",
           "Hypoglycémie : < 0,6 g/L → donne du sucre",
           "Victime consciente : sucre par la bouche (jus de fruit, morceau de sucre)",
           "Victime inconsciente : RIEN par la bouche → gel de sucre (Glucogel®) sur les gencives"
@@ -1250,6 +1250,15 @@
         "list": [
           "❤️ Réanimation : bases et RCP"
         ]
+      },
+      {
+        "subtitle": "Quel ordre de bilan ?",
+        "type": "success",
+        "list": [
+          "🩺 <strong>Maladies</strong> (urgences médicales) : <strong>ABCDE</strong>",
+          "💓 <strong>Réanimation</strong> (arrêt cardiaque) : <strong>C-A-B</strong>",
+          "🚑 <strong>Traumatologie</strong> : <strong>XABCDE</strong> (X = hémorragie massive d'abord)"
+        ]
       }
     ]
   },
@@ -1434,6 +1443,15 @@
           "👶 La victime particulière",
           "🤿 Accidents de plongée"
         ]
+      },
+      {
+        "subtitle": "Quel ordre de bilan ?",
+        "type": "success",
+        "list": [
+          "🩺 <strong>Maladies</strong> (urgences médicales) : <strong>ABCDE</strong>",
+          "💓 <strong>Réanimation</strong> (arrêt cardiaque) : <strong>C-A-B</strong>",
+          "🚑 <strong>Traumatologie</strong> : <strong>XABCDE</strong> (X = hémorragie massive d'abord)"
+        ]
       }
     ]
   },
@@ -1568,7 +1586,7 @@
       {
         "subtitle": "➕ Complément : surélévation des jambes",
         "type": "warning",
-        "text": "Le Cours conseille de surélever les jambes si possible. Le Résumé précise : <strong>(rappel protocole FR)</strong> la surélévation des jambes est un geste médical, à ne pas pratiquer sans cadre. Suivre le protocole en vigueur dans votre organisation."
+        "text": "Le Cours mentionne la surélévation des jambes lors d'une syncope. <strong>Selon le protocole français, c'est un geste médical</strong> : nous ne le pratiquons pas."
       },
       {
         "subtitle": "Syncope : les erreurs à éviter",
@@ -1630,7 +1648,7 @@
         "text": "Le pancréas (derrière l'estomac, quadrant supérieur gauche) a une fonction digestive (enzymes) et endocrine (insuline). L'<strong>insuline</strong> est la « clé » qui fait entrer le glucose dans les cellules et fait baisser la glycémie.",
         "list": [
           "🍽️ Après un repas : glycémie qui monte, libération d'insuline, le glucose entre dans les cellules (énergie ou stockage), la glycémie baisse",
-          "📊 À jeun : environ <strong>70-100 mg/dL</strong> (le Résumé indique 70-110 mg/dL, soit 0,70-1,10 g/L)",
+          "📊 À jeun : environ <strong>70-100 mg/dL</strong>",
           "📈 Après un repas : jusqu'à environ <strong>140 mg/dL</strong>",
           "🚰 <strong>Seuil rénal</strong> : environ <strong>180 mg/dL</strong>. Au-delà, sucre dans les urines (glycosurie)"
         ],
@@ -1694,7 +1712,7 @@
         "list": [
           "🛡️ « Ne bloque pas, protège » pour la convulsion",
           "⏱️ Convulsion de plus de 5 min ou crises enchaînées = 15/112",
-          "🩸 « C-A-B, puis glycémie » : penser glycémie après toute convulsion",
+          "🩸 « ABCDE, puis glycémie » : penser glycémie après toute convulsion",
           "🛏️ « PLS si inconscient et respire »",
           "⏳ Syncope : courte, récupération rapide. Plus d'1 min ou signes graves = 15",
           "🌡️ « Tiède, pas froide » pour la fièvre chez l'enfant",
@@ -1721,7 +1739,7 @@
       },
       {
         "subtitle": "AVC ischémique : l'artère bouchée",
-        "text": "Le plus fréquent : environ <strong>80-85%</strong> des AVC. Une artère du cerveau est bloquée, le plus souvent par un <strong>caillot</strong> (thrombus).",
+        "text": "Le plus fréquent : environ <strong>85%</strong> des AVC. Une artère du cerveau est bloquée, le plus souvent par un <strong>caillot</strong> (thrombus).",
         "list": [
           "🩸 Le caillot se forme sur place dans une artère rétrécie (cholestérol), ou plus souvent ailleurs (souvent le cœur), puis voyage et se coince : c'est une <strong>embolie</strong>",
           "💨 Plus rarement : embolie gazeuse (air) ou graisseuse",
@@ -1732,7 +1750,7 @@
       },
       {
         "subtitle": "AVC hémorragique : l'artère rompue",
-        "text": "Environ <strong>15-20%</strong> des cas, mais souvent plus grave et mortel. Un vaisseau se rompt et le sang se répand dans ou autour du cerveau.",
+        "text": "Environ <strong>15%</strong> des cas, mais souvent plus grave et mortel. Un vaisseau se rompt et le sang se répand dans ou autour du cerveau.",
         "list": [
           "1️⃣ La zone irriguée par l'artère ne reçoit plus de sang",
           "2️⃣ L'hématome comprime et abîme les tissus voisins",
@@ -1881,7 +1899,7 @@
         "type": "success",
         "list": [
           "⏱️ Le temps, c'est du cerveau",
-          "🧱 Ischémique (80-85%) = artère bouchée. Hémorragique (15-20%) = artère rompue, cause n°1 l'HTA",
+          "🧱 Ischémique (85%) = artère bouchée. Hémorragique (15%) = artère rompue, cause n°1 l'HTA",
           "⚡ FAST : un seul signe = 15/112 + heure de début",
           "🏥 AIT = urgence absolue, hôpital même si tout a disparu",
           "📢 Toujours dire « suspicion d'AVC »",
@@ -2117,7 +2135,7 @@
         "type": "warning",
         "list": [
           "🗣️ Ne peut pas finir ses phrases, parle par mots",
-          "⏩ Respiration rapide (tachypnée : &gt; 20/min selon le résumé, &gt; 24-30/min selon le cours) ou au contraire très lente",
+          "⏩ Respiration rapide (tachypnée : &gt; 20/min) ou au contraire très lente",
           "💪 Tirage : muscles du cou et entre les côtes qui se creusent",
           "👃 Battements des ailes du nez (surtout chez l'enfant), lèvres pincées",
           "🪑 Position tripode : assis, penché en avant, en appui sur les bras",
@@ -2301,7 +2319,7 @@
           "6️⃣ Retirer, masser la zone, garder le stylo pour les secours",
           "7️⃣ Pas d'amélioration après 5-10 min : 2e dose avec un NOUVEAU stylo"
         ],
-        "details": "Durée du massage : le cours indique environ 30 secondes, le résumé 10 secondes. Enfant : il existe des dosages pédiatriques ; pincer le muscle de la cuisse pour éviter l'os. Nourrisson (&lt; 7,5 kg) : on ne décide pas seul, on contacte la régulation médicale. En situation vitale sans stylo pédiatrique disponible, l'inaction est plus dangereuse : suivre la régulation."
+        "details": "Après le retrait, masser la zone d'injection environ <strong>10 secondes</strong>. Enfant : il existe des dosages pédiatriques ; pincer le muscle de la cuisse pour éviter l'os. Nourrisson (&lt; 7,5 kg) : on ne décide pas seul, on contacte la régulation médicale. En situation vitale sans stylo pédiatrique disponible, l'inaction est plus dangereuse : suivre la régulation."
       },
       {
         "subtitle": "Hyperventilation",
@@ -2329,7 +2347,7 @@
           "<strong>D - Disability</strong> : confusion, agitation, somnolence (hypoxie / excès de CO₂)",
           "<strong>E - Exposure</strong> : allergènes, fièvre (pneumonie), tabac (BPCO), immobilisation (EP), antécédents (asthme, BPCO, allergies)"
         ],
-        "details": "Le résumé rappelle aussi l'ordre C-A-B (Circulation, Airway, Breathing). Pensez aux antécédents : beaucoup de patients appellent après avoir déjà essayé des traitements, leur état peut être plus avancé que vous ne le pensez."
+        "details": "Pensez aux antécédents : beaucoup de patients appellent après avoir déjà essayé des traitements, leur état peut être plus avancé que vous ne le pensez."
       },
       {
         "subtitle": "Signes de gravité : appeler les secours",
@@ -2619,16 +2637,16 @@
         ]
       },
       {
-        "subtitle": "Mnémotechnique : OPPRESS",
+        "subtitle": "Mnémotechnique : OPQRST",
         "type": "mnemonic",
-        "text": "Pour la douleur cardiaque :",
+        "text": "Pour caractériser une douleur :",
         "list": [
-          "<strong>O</strong> : Oppression",
-          "<strong>P</strong> : Persistante",
-          "<strong>R</strong> : Irradiations",
-          "<strong>E</strong> : Essoufflement",
-          "<strong>S</strong> : Sueurs",
-          "<strong>S</strong> : Signes de choc (pâleur, malaise)"
+          "<strong>O</strong> : Origine (quand et comment elle a commencé)",
+          "<strong>P</strong> : Provoquée par (ce qui la déclenche, l'aggrave ou la soulage)",
+          "<strong>Q</strong> : Qualification (serrement, brûlure, coup de poignard…)",
+          "<strong>R</strong> : Région (où elle se situe, et ses irradiations)",
+          "<strong>S</strong> : Sévérité (intensité de 0 à 10)",
+          "<strong>T</strong> : Temps (depuis combien de temps, évolution)"
         ]
       }
     ]
@@ -3427,6 +3445,15 @@
           "🌊 Noyade et électrisation",
           "🌡️ Traumatismes climatiques",
           "🐍 Traumatismes liés aux animaux"
+        ]
+      },
+      {
+        "subtitle": "Quel ordre de bilan ?",
+        "type": "success",
+        "list": [
+          "🩺 <strong>Maladies</strong> (urgences médicales) : <strong>ABCDE</strong>",
+          "💓 <strong>Réanimation</strong> (arrêt cardiaque) : <strong>C-A-B</strong>",
+          "🚑 <strong>Traumatologie</strong> : <strong>XABCDE</strong> (X = hémorragie massive d'abord)"
         ]
       }
     ]
@@ -4740,8 +4767,7 @@
           "🔴 <strong>Rectorragie</strong> : sang rouge par l'anus (saignement bas)",
           "⚫ <strong>Méléna</strong> : selles noires (saignement haut, sang digéré)",
           "🪨 <strong>Défense abdominale</strong> : abdomen dur qui se contracte à la palpation"
-        ],
-        "details": "À vérifier avec le formateur : le volume de sang que l'abdomen peut contenir sans signe extérieur était peu audible sur l'enregistrement. On retient couramment environ 1,5 L."
+        ]
       }
     ]
   },
@@ -5004,7 +5030,7 @@
           "Signes de choc neurogène",
           "⚠️ <strong>Piège</strong> : sur le terrain, il est impossible de déterminer la nature exacte et l'étendue de la lésion. On agit avec une extrême prudence pour éviter toute aggravation"
         ],
-        "details": "➕ Complément, à vérifier avec le formateur : un repère anatomique cité à l'oral était inaudible (« à partir de cette ligne, on suspecte une lésion cervicale »). Dans le PHTLS, on retient généralement que toute lésion au-dessus des clavicules fait suspecter une atteinte du rachis cervical."
+        "details": "➕ Complément : dans le PHTLS, toute lésion <strong>au-dessus des clavicules</strong> fait suspecter une atteinte du rachis cervical."
       },
       {
         "subtitle": "Rappel : le choc neurogène",
